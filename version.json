@@ -1,0 +1,10 @@
+{
+    "versionCode":  4,
+    "versionName":  "2026-12-22_v4",
+    "apkFileName":  "TopHeroesAuto_2026-12-22_v4.apk",
+    "downloadUrl":  "https://github.com/truonggiangtvtk-cmd/topheroes-auto-releases/releases/download/v2026-12-22_v4/TopHeroesAuto_2026-12-22_v4.apk",
+    "sha256":  "d285caa42f161be3f0dc9abba8154ab9f607d99ee9569006337ed494934a9254",
+    "sizeBytes":  49366789,
+    "changelog":  "Sửa lỗi nút Cập nhật trên mạng Wi-Fi chặn github.com: (1) Đọc version.json qua raw.githubusercontent.com (0 rate limit, 46ms); (2) Tải APK tự dự phòng sang api.github.com -\u003e release-assets CDN; (3) Hiển thị trạng thái kiểm tra và lỗi trực tiếp trên dòng phiên bản Card 1 + log [updater].",
+    "assetApiUrl":  "https://api.github.com/repos/truonggiangtvtk-cmd/topheroes-auto-releases/releases/assets/920688765"
+}
