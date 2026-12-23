@@ -1,10 +1,10 @@
 {
-    "versionCode":  7,
-    "versionName":  "2026-12-23_v2",
-    "apkFileName":  "TopHeroesAuto_2026-12-23_v2.apk",
-    "downloadUrl":  "https://github.com/truonggiangtvtk-cmd/topheroes-auto-releases/releases/download/v2026-12-23_v2/TopHeroesAuto_2026-12-23_v2.apk",
-    "sha256":  "d045621fdc771cb486456f7c9977de66bff37eedbea63f42379cddeff35dfde0",
-    "sizeBytes":  49366901,
-    "changelog":  "Sua loi khong danh Vua Slime (12:00-14:00): chi kiem tra vung giua modal (wbInnerNorm) de nut \u0027Tap ket cua...\u0027 tren map/chat khong chan nhan dien world_boss_detail, ho tro goi 1 doi dao mo ve danh Boss The Gioi du NL \u003c 20 (0 NL), hien ten Vua Slime/Son Than linh hoat + bo sung log [world_boss_ocr]; khong bo lo the Xe S5 chua ghi S5 trong Chat.",
-    "assetApiUrl":  "https://api.github.com/repos/truonggiangtvtk-cmd/topheroes-auto-releases/releases/assets/925984863"
+    "versionCode":  8,
+    "versionName":  "2026-12-23_v3",
+    "apkFileName":  "TopHeroesAuto_2026-12-23_v3.apk",
+    "downloadUrl":  "https://github.com/truonggiangtvtk-cmd/topheroes-auto-releases/releases/download/v2026-12-23_v3/TopHeroesAuto_2026-12-23_v3.apk",
+    "sha256":  "0c3afd20a16b03de25a10c9a79cef8e04da355d546f44bf1c2899ffd453460b1",
+    "sizeBytes":  49383421,
+    "changelog":  "Them nhiem vu ngay thu 18: Tiem Diem (Huan Chuong: Ruong Go/Da/Ruby Theo Cap Do) \u0026 Tiem Hoi (Diem Hoi: 7 mon ngay phia tren dong tuan) sau 09:00 sang; vao qua bieu tuong la co Hoi (tu ca Thanh chinh va Ban do The gioi) -\u003e o Tiem, tu bam nut MAX va nut xanh Mua, khoa VND/Kim Cuong.",
+    "assetApiUrl":  "https://api.github.com/repos/truonggiangtvtk-cmd/topheroes-auto-releases/releases/assets/926765362"
 }
