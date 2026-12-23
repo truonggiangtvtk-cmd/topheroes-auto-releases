@@ -1,10 +1,10 @@
 {
-    "versionCode":  9,
-    "versionName":  "2026-12-23_v4",
-    "apkFileName":  "TopHeroesAuto_2026-12-23_v4.apk",
-    "downloadUrl":  "https://github.com/truonggiangtvtk-cmd/topheroes-auto-releases/releases/download/v2026-12-23_v4/TopHeroesAuto_2026-12-23_v4.apk",
-    "sha256":  "149a2a94e31a77d15de8f53d0061af034c1da72b650875d929c023d975032e8a",
+    "versionCode":  10,
+    "versionName":  "2026-12-23_v5",
+    "apkFileName":  "TopHeroesAuto_2026-12-23_v5.apk",
+    "downloadUrl":  "https://github.com/truonggiangtvtk-cmd/topheroes-auto-releases/releases/download/v2026-12-23_v5/TopHeroesAuto_2026-12-23_v5.apk",
+    "sha256":  "89a490e8acaa577431430bf48db826f6e92c0c30c41f668b072f23afe7d3a816",
     "sizeBytes":  49383421,
-    "changelog":  "Sua loi nhan dien tab dang mo \u0027Tiem Hoi\u0027 / \u0027Tiem Diem\u0027 (mau vang sang g=175 vuot nguong orangeRatio -\u003e chuyen sang nhan dien bang OCR tab con + do sang avgLum + log [pgshop_tab]).",
-    "assetApiUrl":  "https://api.github.com/repos/truonggiangtvtk-cmd/topheroes-auto-releases/releases/assets/926874708"
+    "changelog":  "Sua loi Tiem Hoi vuot qua hang 4 (Ruong Da \u0026 Ruong Ruby): giam luc vuot + tu cuon nhe nguoc len neu bi lo qua dong tuan, sua regex \u0027vinh quan\u0027 khong trung \u0027vinh quang hoi\u0027, them guildShopLogicVersion=2 tu kiem tra lai hom nay; sua loi search_dialog CYCLE_DONE khong bam BACK.",
+    "assetApiUrl":  "https://api.github.com/repos/truonggiangtvtk-cmd/topheroes-auto-releases/releases/assets/926957935"
 }
