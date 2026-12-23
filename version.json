@@ -1,10 +1,10 @@
 {
-    "versionCode":  6,
-    "versionName":  "2026-12-23_v1",
-    "apkFileName":  "TopHeroesAuto_2026-12-23_v1.apk",
-    "downloadUrl":  "https://github.com/truonggiangtvtk-cmd/topheroes-auto-releases/releases/download/v2026-12-23_v1/TopHeroesAuto_2026-12-23_v1.apk",
-    "sha256":  "9d09dce3f54c6e5f51faa23d212e44d27cf9b50a35bccc970edc388115fcd215",
+    "versionCode":  7,
+    "versionName":  "2026-12-23_v2",
+    "apkFileName":  "TopHeroesAuto_2026-12-23_v2.apk",
+    "downloadUrl":  "https://github.com/truonggiangtvtk-cmd/topheroes-auto-releases/releases/download/v2026-12-23_v2/TopHeroesAuto_2026-12-23_v2.apk",
+    "sha256":  "d045621fdc771cb486456f7c9977de66bff37eedbea63f42379cddeff35dfde0",
     "sizeBytes":  49366901,
-    "changelog":  "Sua loi crash \u0027No group 2\u0027 o man Thu Quan Ruby (mo rong vung doc x/15 va dung getOrNull an toan), chan log/cham nham tab Uoc Nguyen Bi Bao luc man hieu ung Chieu Mo bi toi (lum \u003c 60) va siet dieu kien Bi Bao chi bam khi thay ro 1/1; bo sung log chan doan [ruby_guard_gate].",
-    "assetApiUrl":  "https://api.github.com/repos/truonggiangtvtk-cmd/topheroes-auto-releases/releases/assets/925568074"
+    "changelog":  "Sua loi khong danh Vua Slime (12:00-14:00): chi kiem tra vung giua modal (wbInnerNorm) de nut \u0027Tap ket cua...\u0027 tren map/chat khong chan nhan dien world_boss_detail, ho tro goi 1 doi dao mo ve danh Boss The Gioi du NL \u003c 20 (0 NL), hien ten Vua Slime/Son Than linh hoat + bo sung log [world_boss_ocr]; khong bo lo the Xe S5 chua ghi S5 trong Chat.",
+    "assetApiUrl":  "https://api.github.com/repos/truonggiangtvtk-cmd/topheroes-auto-releases/releases/assets/925984863"
 }
