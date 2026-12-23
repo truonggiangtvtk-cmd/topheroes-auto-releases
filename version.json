@@ -1,10 +1,10 @@
 {
-    "versionCode":  10,
-    "versionName":  "2026-12-23_v5",
-    "apkFileName":  "TopHeroesAuto_2026-12-23_v5.apk",
-    "downloadUrl":  "https://github.com/truonggiangtvtk-cmd/topheroes-auto-releases/releases/download/v2026-12-23_v5/TopHeroesAuto_2026-12-23_v5.apk",
-    "sha256":  "89a490e8acaa577431430bf48db826f6e92c0c30c41f668b072f23afe7d3a816",
-    "sizeBytes":  49383421,
-    "changelog":  "Sua loi Tiem Hoi vuot qua hang 4 (Ruong Da \u0026 Ruong Ruby): giam luc vuot + tu cuon nhe nguoc len neu bi lo qua dong tuan, sua regex \u0027vinh quan\u0027 khong trung \u0027vinh quang hoi\u0027, them guildShopLogicVersion=2 tu kiem tra lai hom nay; sua loi search_dialog CYCLE_DONE khong bam BACK.",
-    "assetApiUrl":  "https://api.github.com/repos/truonggiangtvtk-cmd/topheroes-auto-releases/releases/assets/926957935"
+    "versionCode":  11,
+    "versionName":  "2026-12-23_v6",
+    "apkFileName":  "TopHeroesAuto_2026-12-23_v6.apk",
+    "downloadUrl":  "https://github.com/truonggiangtvtk-cmd/topheroes-auto-releases/releases/download/v2026-12-23_v6/TopHeroesAuto_2026-12-23_v6.apk",
+    "sha256":  "701a88c189d4322596b89db7eb2acc5c815836722b43d76c30fe5f9225671bdb",
+    "sizeBytes":  49399805,
+    "changelog":  "1. Ghi nhớ vĩnh viễn trong ngày (đến 09:00 sáng) Tiệc Lễ Tạ Ơn \u0026 Xô Nước Đá đã thu/không còn hộp quà (theo tên chủ sở hữu \u0026 tọa độ) để bỏ qua, không quét lại. 2. Tự động căn chỉnh đa thiết bị (calVersion=3): tự đo thêm mép dưới khung game (bù thanh điều hướng sáng/tối/xám \u0026 thanh trạng thái trắng/tối trên A8 Star, Xiaomi 17 Ultra, Mi Mix 3, K50 Pro). 3. Sửa lỗi bắt/bấm thẻ Xe Đỏ trong Chat (không khóa 45p sớm trước khi mở thẻ, co giãn theo L.k, tự canh tâm nút thực tế, thêm log [carriage_dbg]). 4. Giảm mở lặp Quà Hội trong 1 lần vào Hội.",
+    "assetApiUrl":  "https://api.github.com/repos/truonggiangtvtk-cmd/topheroes-auto-releases/releases/assets/927004248"
 }
