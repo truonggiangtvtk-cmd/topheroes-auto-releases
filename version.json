@@ -1,10 +1,10 @@
 {
-    "versionCode":  5,
-    "versionName":  "2026-12-22_v5",
-    "apkFileName":  "TopHeroesAuto_2026-12-22_v5.apk",
-    "downloadUrl":  "https://github.com/truonggiangtvtk-cmd/topheroes-auto-releases/releases/download/v2026-12-22_v5/TopHeroesAuto_2026-12-22_v5.apk",
-    "sha256":  "952ab4ca11c74fcf86dcc5883d9d9b588c2455e362b90f2a657c6c2c47f0f7a2",
+    "versionCode":  6,
+    "versionName":  "2026-12-23_v1",
+    "apkFileName":  "TopHeroesAuto_2026-12-23_v1.apk",
+    "downloadUrl":  "https://github.com/truonggiangtvtk-cmd/topheroes-auto-releases/releases/download/v2026-12-23_v1/TopHeroesAuto_2026-12-23_v1.apk",
+    "sha256":  "9d09dce3f54c6e5f51faa23d212e44d27cf9b50a35bccc970edc388115fcd215",
     "sizeBytes":  49366901,
-    "changelog":  "Thêm nhiệm vụ hàng ngày Tập kết Thủ Quân Ruby (tab Quân Địch → Thủ Quân Ruby cấp tối đa → bấm nút trái \u0027Tấn công 5 lần / -25 NL\u0027): giới hạn đúng 01 lần/ngày, tự khóa đến 09:00 sáng sau khi xuất quân hoặc khi đọc thấy số lượt còn lại ≤ 10/15.",
-    "assetApiUrl":  "https://api.github.com/repos/truonggiangtvtk-cmd/topheroes-auto-releases/releases/assets/920825858"
+    "changelog":  "Sua loi crash \u0027No group 2\u0027 o man Thu Quan Ruby (mo rong vung doc x/15 va dung getOrNull an toan), chan log/cham nham tab Uoc Nguyen Bi Bao luc man hieu ung Chieu Mo bi toi (lum \u003c 60) va siet dieu kien Bi Bao chi bam khi thay ro 1/1; bo sung log chan doan [ruby_guard_gate].",
+    "assetApiUrl":  "https://api.github.com/repos/truonggiangtvtk-cmd/topheroes-auto-releases/releases/assets/925568074"
 }
