@@ -1,10 +1,10 @@
 {
-    "versionCode":  16,
-    "versionName":  "2026-12-24_v5",
-    "apkFileName":  "TopHeroesAuto_2026-12-24_v5.apk",
-    "downloadUrl":  "https://github.com/truonggiangtvtk-cmd/topheroes-auto-releases/releases/download/v2026-12-24_v5/TopHeroesAuto_2026-12-24_v5.apk",
-    "sha256":  "645da0d65ed74eff62633d586f9aec19b430635dff26a2df5ae6301d75055109",
-    "sizeBytes":  49399805,
-    "changelog":  "Chỉ áp dụng giới hạn 20 lượt/ngày (khóa far_right) đối với boss tuần Vua Bộ Xương. Các boss tuần khác (Rồng Đen, Vua Người Tuyết, v.v.) không bị giới hạn 20 lượt và sẽ tiếp tục tập kết đến khi hết năng lượng.",
-    "assetApiUrl":  "https://api.github.com/repos/truonggiangtvtk-cmd/topheroes-auto-releases/releases/assets/933646430"
+    "versionCode":  17,
+    "versionName":  "2026-12-24_v6",
+    "apkFileName":  "TopHeroesAuto_2026-12-24_v6.apk",
+    "downloadUrl":  "https://github.com/truonggiangtvtk-cmd/topheroes-auto-releases/releases/download/v2026-12-24_v6/TopHeroesAuto_2026-12-24_v6.apk",
+    "sha256":  "8556b4312a541a436a3ab0a581fd518714375eec9511ae643d6d8f38954b7868",
+    "sizeBytes":  49416417,
+    "changelog":  "Bổ sung đồng bộ tự động số lượng kho bình năng lượng +25 NL và +50 NL từ dòng \u0027Số lượng đạo cụ: N\u0027 trong bảng Hồi Năng Lượng (nếu bình hết không hiện sẽ tự ghi 0). Giao diện hiển thị rõ \u0027Bình +25 NL (Kho: N)\u0027 / \u0027Bình +50 NL (Kho: N)\u0027 và tự khóa giới hạn tối đa theo đúng số lượng đang có trong kho.",
+    "assetApiUrl":  "https://api.github.com/repos/truonggiangtvtk-cmd/topheroes-auto-releases/releases/assets/933669876"
 }
