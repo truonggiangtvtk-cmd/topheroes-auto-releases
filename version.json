@@ -1,10 +1,10 @@
 {
-    "versionCode":  17,
-    "versionName":  "2026-12-24_v6",
-    "apkFileName":  "TopHeroesAuto_2026-12-24_v6.apk",
-    "downloadUrl":  "https://github.com/truonggiangtvtk-cmd/topheroes-auto-releases/releases/download/v2026-12-24_v6/TopHeroesAuto_2026-12-24_v6.apk",
-    "sha256":  "8556b4312a541a436a3ab0a581fd518714375eec9511ae643d6d8f38954b7868",
+    "versionCode":  18,
+    "versionName":  "2026-12-24_v7",
+    "apkFileName":  "TopHeroesAuto_2026-12-24_v7.apk",
+    "downloadUrl":  "https://github.com/truonggiangtvtk-cmd/topheroes-auto-releases/releases/download/v2026-12-24_v7/TopHeroesAuto_2026-12-24_v7.apk",
+    "sha256":  "731ab422af7371700caa684b82f2f379b8e02da14bd70ac88a18767f43794c21",
     "sizeBytes":  49416417,
-    "changelog":  "Bổ sung đồng bộ tự động số lượng kho bình năng lượng +25 NL và +50 NL từ dòng \u0027Số lượng đạo cụ: N\u0027 trong bảng Hồi Năng Lượng (nếu bình hết không hiện sẽ tự ghi 0). Giao diện hiển thị rõ \u0027Bình +25 NL (Kho: N)\u0027 / \u0027Bình +50 NL (Kho: N)\u0027 và tự khóa giới hạn tối đa theo đúng số lượng đang có trong kho.",
-    "assetApiUrl":  "https://api.github.com/repos/truonggiangtvtk-cmd/topheroes-auto-releases/releases/assets/933669876"
+    "changelog":  "Tăng tốc và chống ngắt quãng khi tập kết Rồng Đen / Boss Tuần: giảm thời gian chờ sau khi bấm nút đỏ Tập Kết (2s -\u003e 1s), không tự động đóng bảng boss_detail giữa chừng vì thông báo Chat/Xe Đỏ hoặc pha daily_collect (khi Xô \u0026 Tiệc đã xong 5/5).",
+    "assetApiUrl":  "https://api.github.com/repos/truonggiangtvtk-cmd/topheroes-auto-releases/releases/assets/933709739"
 }
