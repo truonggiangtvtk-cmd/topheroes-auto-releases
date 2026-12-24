@@ -1,10 +1,10 @@
 {
-    "versionCode":  14,
-    "versionName":  "2026-12-24_v3",
-    "apkFileName":  "TopHeroesAuto_2026-12-24_v3.apk",
-    "downloadUrl":  "https://github.com/truonggiangtvtk-cmd/topheroes-auto-releases/releases/download/v2026-12-24_v3/TopHeroesAuto_2026-12-24_v3.apk",
-    "sha256":  "8e4c9923c0d5d67fc9ce112e51d48fbb7e045778f3c3888b365b661d4043bbff",
+    "versionCode":  15,
+    "versionName":  "2026-12-24_v4",
+    "apkFileName":  "TopHeroesAuto_2026-12-24_v4.apk",
+    "downloadUrl":  "https://github.com/truonggiangtvtk-cmd/topheroes-auto-releases/releases/download/v2026-12-24_v4/TopHeroesAuto_2026-12-24_v4.apk",
+    "sha256":  "6eefcb3e5d862387992e80368ed634329e37c44f6c947d0de455dfb34af8133c",
     "sizeBytes":  49399805,
-    "changelog":  "1. Thêm nhận diện Boss Thế Giới Kỵ Sĩ Không Đầu (12:00–14:00) \u0026 tự rút đội đào mỏ về đánh ngay khi 4/4 đội bận (kể cả trong pha daily_collect, khi bấm Tấn Công bị popup thiếu đội). 2. Sửa lỗi MIUI đứng chờ do overlay hệ thống miui.systemui.plugin (bỏ qua mọi package chứa systemui).",
-    "assetApiUrl":  "https://api.github.com/repos/truonggiangtvtk-cmd/topheroes-auto-releases/releases/assets/932891776"
+    "changelog":  "Sửa lỗi nhận diện số Mảnh Vàng \u0026 Kim Cương khi mua thêm lượt Xe Đỏ 1000 KC (parseRewardNumbers đọc chuẩn x2/2x/x300/300x/30o, mở rộng vùng crop số lượng ở góc icon, không bỏ qua sớm trên thẻ Chat nhỏ khi chưa đọc rõ đủ cả 2 loại icon, tăng thời gian chờ xác nhận popup 1000 KC lên 35s và thêm log [extra_carriage_eval]).",
+    "assetApiUrl":  "https://api.github.com/repos/truonggiangtvtk-cmd/topheroes-auto-releases/releases/assets/933553050"
 }
