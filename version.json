@@ -1,10 +1,10 @@
 {
-    "versionCode":  15,
-    "versionName":  "2026-12-24_v4",
-    "apkFileName":  "TopHeroesAuto_2026-12-24_v4.apk",
-    "downloadUrl":  "https://github.com/truonggiangtvtk-cmd/topheroes-auto-releases/releases/download/v2026-12-24_v4/TopHeroesAuto_2026-12-24_v4.apk",
-    "sha256":  "6eefcb3e5d862387992e80368ed634329e37c44f6c947d0de455dfb34af8133c",
+    "versionCode":  16,
+    "versionName":  "2026-12-24_v5",
+    "apkFileName":  "TopHeroesAuto_2026-12-24_v5.apk",
+    "downloadUrl":  "https://github.com/truonggiangtvtk-cmd/topheroes-auto-releases/releases/download/v2026-12-24_v5/TopHeroesAuto_2026-12-24_v5.apk",
+    "sha256":  "645da0d65ed74eff62633d586f9aec19b430635dff26a2df5ae6301d75055109",
     "sizeBytes":  49399805,
-    "changelog":  "Sửa lỗi nhận diện số Mảnh Vàng \u0026 Kim Cương khi mua thêm lượt Xe Đỏ 1000 KC (parseRewardNumbers đọc chuẩn x2/2x/x300/300x/30o, mở rộng vùng crop số lượng ở góc icon, không bỏ qua sớm trên thẻ Chat nhỏ khi chưa đọc rõ đủ cả 2 loại icon, tăng thời gian chờ xác nhận popup 1000 KC lên 35s và thêm log [extra_carriage_eval]).",
-    "assetApiUrl":  "https://api.github.com/repos/truonggiangtvtk-cmd/topheroes-auto-releases/releases/assets/933553050"
+    "changelog":  "Chá»‰ Ã¡p dá»¥ng giá»›i háº¡n 20 lÆ°á»£t/ngÃ y (khÃ³a far_right) Ä‘á»‘i vá»›i boss tuáº§n Vua Bá»™ XÆ°Æ¡ng. CÃ¡c boss tuáº§n khÃ¡c (Rá»“ng Äen, Vua NgÆ°á»i Tuyáº¿t, v.v.) khÃ´ng bá»‹ giá»›i háº¡n 20 lÆ°á»£t vÃ  sáº½ tiáº¿p tá»¥c táº­p káº¿t Ä‘áº¿n khi háº¿t nÄƒng lÆ°á»£ng.",
+    "assetApiUrl":  ""
 }
