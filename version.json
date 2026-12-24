@@ -1,10 +1,10 @@
 {
-    "versionCode":  13,
-    "versionName":  "2026-12-24_v2",
-    "apkFileName":  "TopHeroesAuto_2026-12-24_v2.apk",
-    "downloadUrl":  "https://github.com/truonggiangtvtk-cmd/topheroes-auto-releases/releases/download/v2026-12-24_v2/TopHeroesAuto_2026-12-24_v2.apk",
-    "sha256":  "761503f6a086cf86eed435f38f598d9773a6485dc45dd6af05b59fd7db83ec4a",
+    "versionCode":  14,
+    "versionName":  "2026-12-24_v3",
+    "apkFileName":  "TopHeroesAuto_2026-12-24_v3.apk",
+    "downloadUrl":  "https://github.com/truonggiangtvtk-cmd/topheroes-auto-releases/releases/download/v2026-12-24_v3/TopHeroesAuto_2026-12-24_v3.apk",
+    "sha256":  "8e4c9923c0d5d67fc9ce112e51d48fbb7e045778f3c3888b365b661d4043bbff",
     "sizeBytes":  49399805,
-    "changelog":  "1. Sửa triệt để lỗi sót Xô Nước Đá / Tiệc Lễ Tạ Ơn khi hết đội: giữ ưu tiên rút đội \u0026 chờ đội về (150s, không bị Chat chen ngang), sau khi xuất quân 1 xô/tiệc tiếp tục quét hết các hộp quà còn trên màn hình rồi mới được đi đào Ruby hoặc Tập Kết. 2. Sửa lỗi v6 ghi nhớ nhầm chủ sở hữu do OCR rác (feastLogicVersion=3 tự làm sạch collectedFeastSpots/collectedBucketSpots, KHÔNG bao giờ bỏ qua kiến trúc đang có hộp quà đỏ/cam ở trên, bỏ tự ghi nhớ khi không thấy redGift). 3. Lọc sạch rác OCR trong extractFeastOwnerToken.",
-    "assetApiUrl":  "https://api.github.com/repos/truonggiangtvtk-cmd/topheroes-auto-releases/releases/assets/932354122"
+    "changelog":  "1. Thêm nhận diện Boss Thế Giới Kỵ Sĩ Không Đầu (12:00–14:00) \u0026 tự rút đội đào mỏ về đánh ngay khi 4/4 đội bận (kể cả trong pha daily_collect, khi bấm Tấn Công bị popup thiếu đội). 2. Sửa lỗi MIUI đứng chờ do overlay hệ thống miui.systemui.plugin (bỏ qua mọi package chứa systemui).",
+    "assetApiUrl":  "https://api.github.com/repos/truonggiangtvtk-cmd/topheroes-auto-releases/releases/assets/932891776"
 }
