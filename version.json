@@ -1,10 +1,10 @@
 {
-    "versionCode":  11,
-    "versionName":  "2026-12-23_v6",
-    "apkFileName":  "TopHeroesAuto_2026-12-23_v6.apk",
-    "downloadUrl":  "https://github.com/truonggiangtvtk-cmd/topheroes-auto-releases/releases/download/v2026-12-23_v6/TopHeroesAuto_2026-12-23_v6.apk",
-    "sha256":  "701a88c189d4322596b89db7eb2acc5c815836722b43d76c30fe5f9225671bdb",
+    "versionCode":  12,
+    "versionName":  "2026-12-24_v1",
+    "apkFileName":  "TopHeroesAuto_2026-12-24_v1.apk",
+    "downloadUrl":  "https://github.com/truonggiangtvtk-cmd/topheroes-auto-releases/releases/download/v2026-12-24_v1/TopHeroesAuto_2026-12-24_v1.apk",
+    "sha256":  "224037acf271b62224c90e42d33c99ebd9475872e315ca8aef363c37bae3d378",
     "sizeBytes":  49399805,
-    "changelog":  "1. Ghi nhớ vĩnh viễn trong ngày (đến 09:00 sáng) Tiệc Lễ Tạ Ơn \u0026 Xô Nước Đá đã thu/không còn hộp quà (theo tên chủ sở hữu \u0026 tọa độ) để bỏ qua, không quét lại. 2. Tự động căn chỉnh đa thiết bị (calVersion=3): tự đo thêm mép dưới khung game (bù thanh điều hướng sáng/tối/xám \u0026 thanh trạng thái trắng/tối trên A8 Star, Xiaomi 17 Ultra, Mi Mix 3, K50 Pro). 3. Sửa lỗi bắt/bấm thẻ Xe Đỏ trong Chat (không khóa 45p sớm trước khi mở thẻ, co giãn theo L.k, tự canh tâm nút thực tế, thêm log [carriage_dbg]). 4. Giảm mở lặp Quà Hội trong 1 lần vào Hội.",
-    "assetApiUrl":  "https://api.github.com/repos/truonggiangtvtk-cmd/topheroes-auto-releases/releases/assets/927004248"
+    "changelog":  "1. Sửa lỗi treo trong Thành chính khi chạm nhầm kiến trúc trang trí làm ẩn hết menu: tự nhận diện thiếu HUD (cả màn castle \u0026 popup rỗng) và chạm khoảng trống để hiện lại toàn bộ menu thay vì kẹt Back. 2. Sửa lỗi Viện Trợ Kho: nâng cấp quét 2D (findWarehouseChestPos) tìm đúng rương vàng/hộp quà phía trên Nhà Kho (không còn cố định x=500), cho phép thử 2 nhịp trước khi khóa 30p. 3. Sửa lỗi Thưởng Treo Máy: nới regex \u0026 màu nút (xanh lá/xanh dương/cam), không khóa 2 giờ nếu chưa thực sự bấm được nút Nhận.",
+    "assetApiUrl":  "https://api.github.com/repos/truonggiangtvtk-cmd/topheroes-auto-releases/releases/assets/932203008"
 }
