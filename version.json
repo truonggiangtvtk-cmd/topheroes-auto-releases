@@ -5,6 +5,6 @@
     "downloadUrl":  "https://github.com/truonggiangtvtk-cmd/topheroes-auto-releases/releases/download/v2026-12-24_v5/TopHeroesAuto_2026-12-24_v5.apk",
     "sha256":  "645da0d65ed74eff62633d586f9aec19b430635dff26a2df5ae6301d75055109",
     "sizeBytes":  49399805,
-    "changelog":  "Chá»‰ Ã¡p dá»¥ng giá»›i háº¡n 20 lÆ°á»£t/ngÃ y (khÃ³a far_right) Ä‘á»‘i vá»›i boss tuáº§n Vua Bá»™ XÆ°Æ¡ng. CÃ¡c boss tuáº§n khÃ¡c (Rá»“ng Äen, Vua NgÆ°á»i Tuyáº¿t, v.v.) khÃ´ng bá»‹ giá»›i háº¡n 20 lÆ°á»£t vÃ  sáº½ tiáº¿p tá»¥c táº­p káº¿t Ä‘áº¿n khi háº¿t nÄƒng lÆ°á»£ng.",
-    "assetApiUrl":  ""
+    "changelog":  "Chỉ áp dụng giới hạn 20 lượt/ngày (khóa far_right) đối với boss tuần Vua Bộ Xương. Các boss tuần khác (Rồng Đen, Vua Người Tuyết, v.v.) không bị giới hạn 20 lượt và sẽ tiếp tục tập kết đến khi hết năng lượng.",
+    "assetApiUrl":  "https://api.github.com/repos/truonggiangtvtk-cmd/topheroes-auto-releases/releases/assets/933646430"
 }
