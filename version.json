@@ -1,10 +1,10 @@
 {
-    "versionCode":  20,
-    "versionName":  "2026-12-25_v2",
-    "apkFileName":  "TopHeroesAuto_2026-12-25_v2.apk",
-    "downloadUrl":  "https://github.com/truonggiangtvtk-cmd/topheroes-auto-releases/releases/download/v2026-12-25_v2/TopHeroesAuto_2026-12-25_v2.apk",
-    "sha256":  "e06cf5836a9496f98717b73331b5e9549a270478d3254656835d8f6b140d6409",
+    "versionCode":  21,
+    "versionName":  "2026-12-25_v3",
+    "apkFileName":  "TopHeroesAuto_2026-12-25_v3.apk",
+    "downloadUrl":  "https://github.com/truonggiangtvtk-cmd/topheroes-auto-releases/releases/download/v2026-12-25_v3/TopHeroesAuto_2026-12-25_v3.apk",
+    "sha256":  "8ff2815d83d58deb8e0cd680313dc7ee51b63689a2aa422fc954c10cce7f2ce4",
     "sizeBytes":  49416417,
-    "changelog":  "Đồng bộ 100% quét động đa thiết bị (Samsung A8 Star, Xiaomi 17 Ultra, Mi Mix 3, K50 Pro): tự tìm tọa độ động bằng OCR + dải màu cho shop_buy_modal (MAX ^ \u0026 Mua), boss_detail (Tập Kết), march_setup (Đi), decideGuildTechDonate (Cống Hiến xanh), decideRubyMineDetail (Thu Thập trái), decideStaminaEmpty (Dùng xác nhận), và decideEssence (Chuyển Đổi). Khóa chặt không thoát pha quét Xô Nước Đá / Lễ Tạ Ơn khi đang chờ rút đội.",
-    "assetApiUrl":  "https://api.github.com/repos/truonggiangtvtk-cmd/topheroes-auto-releases/releases/assets/937711316"
+    "changelog":  "Sửa triệt để lỗi lặp vô tận \u0027Popup lặp 158 lần -\u003e dùng phím Back thoát hẳn\u0027 trên Xiaomi 17 Ultra (và mọi máy): thay vì ép phím BACK vĩnh viễn ghi đè cả lệnh chạm khoảng trống/nút X, bộ chống kẹt popup nay luân phiên 6 cách thoát (Back -\u003e lệnh TAP gốc của engine -\u003e X đáy -\u003e chạm khoảng trống -\u003e X góc trên phải -\u003e mũi tên góc trái) và giữ nguyên nội dung phân tích để dễ theo dõi.",
+    "assetApiUrl":  "https://api.github.com/repos/truonggiangtvtk-cmd/topheroes-auto-releases/releases/assets/937731045"
 }
