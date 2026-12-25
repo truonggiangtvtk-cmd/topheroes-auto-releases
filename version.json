@@ -1,10 +1,10 @@
 {
-    "versionCode":  31,
-    "versionName":  "2026-12-25_v13",
-    "apkFileName":  "TopHeroesAuto_2026-12-25_v13.apk",
-    "downloadUrl":  "https://github.com/truonggiangtvtk-cmd/topheroes-auto-releases/releases/download/v2026-12-25_v13/TopHeroesAuto_2026-12-25_v13.apk",
-    "sha256":  "59427a9eff06e10472d87546b604511939cad6d6f94e61c691de39f6567aabba",
-    "sizeBytes":  49469726,
-    "changelog":  "Cải thiện Chi Viện trong Đế Quốc Hắc Ám Xâm Nhập: khóa chống trùng cả tọa độ X/Y lẫn tên người chơi (mỗi đội bắt buộc chi viện 1 thành đồng minh khác nhau, bỏ qua nếu đã có đội/đang chi viện), ưu tiên chọn thành gần tâm thành chính nhất và trượt biên ngắn giữ quanh nhà.",
-    "assetApiUrl":  "https://api.github.com/repos/truonggiangtvtk-cmd/topheroes-auto-releases/releases/assets/939399070"
+    "versionCode":  32,
+    "versionName":  "2026-12-25_v14",
+    "apkFileName":  "TopHeroesAuto_2026-12-25_v14.apk",
+    "downloadUrl":  "https://github.com/truonggiangtvtk-cmd/topheroes-auto-releases/releases/download/v2026-12-25_v14/TopHeroesAuto_2026-12-25_v14.apk",
+    "sha256":  "aa3190031a20fe92ee437d175e70b6894b8a4c0091f076cc52d1dc965b503efd",
+    "sizeBytes":  49469742,
+    "changelog":  "Sá»­a chuáº©n vá»‹ trÃ­ chá»n Äá»™i 4 (Ã´ IV á»Ÿ hÃ ng chÃ¢n dung Ä‘Ã¡y mÃ n march_setup táº¡i L.mapX(674), L.botY(860) â€” xÃ¡c minh trá»±c tiáº¿p trÃªn K50 Pro); khi káº¿t thÃºc sá»± kiá»‡n tuáº§n (Boss Há»™i / Äáº¿ Quá»‘c Háº¯c Ãm) tá»± Ä‘á»™ng gá»¡ cooldown Ä‘á»ƒ cá»­ Ä‘á»™i Ä‘i thu tháº­p Má» Ruby Lv 12 tiáº¿p (náº¿u cáº¡n NL); máº·c Ä‘á»‹nh gá»­i Ä‘á»§ cáº£ 4 Ä‘á»™i chi viá»‡n 4 thÃ nh Ä‘á»“ng minh gáº§n nháº¥t.",
+    "assetApiUrl":  "https://api.github.com/repos/truonggiangtvtk-cmd/topheroes-auto-releases/releases/assets/939450550"
 }
