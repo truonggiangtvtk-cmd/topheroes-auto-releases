@@ -1,10 +1,10 @@
 {
-    "versionCode":  32,
-    "versionName":  "2026-12-25_v14",
-    "apkFileName":  "TopHeroesAuto_2026-12-25_v14.apk",
-    "downloadUrl":  "https://github.com/truonggiangtvtk-cmd/topheroes-auto-releases/releases/download/v2026-12-25_v14/TopHeroesAuto_2026-12-25_v14.apk",
-    "sha256":  "aa3190031a20fe92ee437d175e70b6894b8a4c0091f076cc52d1dc965b503efd",
-    "sizeBytes":  49469742,
-    "changelog":  "Sá»­a chuáº©n vá»‹ trÃ­ chá»n Äá»™i 4 (Ã´ IV á»Ÿ hÃ ng chÃ¢n dung Ä‘Ã¡y mÃ n march_setup táº¡i L.mapX(674), L.botY(860) â€” xÃ¡c minh trá»±c tiáº¿p trÃªn K50 Pro); khi káº¿t thÃºc sá»± kiá»‡n tuáº§n (Boss Há»™i / Äáº¿ Quá»‘c Háº¯c Ãm) tá»± Ä‘á»™ng gá»¡ cooldown Ä‘á»ƒ cá»­ Ä‘á»™i Ä‘i thu tháº­p Má» Ruby Lv 12 tiáº¿p (náº¿u cáº¡n NL); máº·c Ä‘á»‹nh gá»­i Ä‘á»§ cáº£ 4 Ä‘á»™i chi viá»‡n 4 thÃ nh Ä‘á»“ng minh gáº§n nháº¥t.",
-    "assetApiUrl":  "https://api.github.com/repos/truonggiangtvtk-cmd/topheroes-auto-releases/releases/assets/939450550"
+    "versionCode":  33,
+    "versionName":  "2026-12-25_v15",
+    "apkFileName":  "TopHeroesAuto_2026-12-25_v15.apk",
+    "downloadUrl":  "https://github.com/truonggiangtvtk-cmd/topheroes-auto-releases/releases/download/v2026-12-25_v15/TopHeroesAuto_2026-12-25_v15.apk",
+    "sha256":  "79da088940ba761315630caa788ac7d408dcc887e2d1e1388ad00dd3a2f63664",
+    "sizeBytes":  49469526,
+    "changelog":  "Sá»­a dá»©t Ä‘iá»ƒm lá»—i láº·p báº¥m tab Äáº¿ Quá»‘c Háº¯c Ãm XÃ¢m Nháº­p khi tá»± quÃ©t lá»‹ch Event: nháº­n diá»‡n trang Ä‘ang má»Ÿ qua khung viá»n cam tab Ä‘Ã¡y + body text phÃ­a trÃªn, Ä‘á»c Ä‘áº¿m ngÆ°á»£c báº±ng crop zoom + BW outline OCR, quÃ©t cáº£ 2 sá»± kiá»‡n trong 1 lÆ°á»£t má»Ÿ Event (1 láº§n/ngÃ y). Gá»¡ Ã´ tá»± sá»­a giá», hiá»ƒn thá»‹ lá»‹ch tá»± quÃ©t + thá»i gian cÃ²n láº¡i trá»±c tiáº¿p trÃªn app kÃ¨m nÃºt \u0027QuÃ©t cáº­p nháº­t lá»‹ch 2 sá»± kiá»‡n ngay\u0027.",
+    "assetApiUrl":  "https://api.github.com/repos/truonggiangtvtk-cmd/topheroes-auto-releases/releases/assets/939890233"
 }
