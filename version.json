@@ -1,10 +1,10 @@
 {
-    "versionCode":  21,
-    "versionName":  "2026-12-25_v3",
-    "apkFileName":  "TopHeroesAuto_2026-12-25_v3.apk",
-    "downloadUrl":  "https://github.com/truonggiangtvtk-cmd/topheroes-auto-releases/releases/download/v2026-12-25_v3/TopHeroesAuto_2026-12-25_v3.apk",
-    "sha256":  "8ff2815d83d58deb8e0cd680313dc7ee51b63689a2aa422fc954c10cce7f2ce4",
+    "versionCode":  22,
+    "versionName":  "2026-12-25_v4",
+    "apkFileName":  "TopHeroesAuto_2026-12-25_v4.apk",
+    "downloadUrl":  "https://github.com/truonggiangtvtk-cmd/topheroes-auto-releases/releases/download/v2026-12-25_v4/TopHeroesAuto_2026-12-25_v4.apk",
+    "sha256":  "8716b2efbb84bf7151e8d768cdea52457fdcefd8291cdd9c22b2d83b1a4ab6de",
     "sizeBytes":  49416417,
-    "changelog":  "Sửa triệt để lỗi lặp vô tận \u0027Popup lặp 158 lần -\u003e dùng phím Back thoát hẳn\u0027 trên Xiaomi 17 Ultra (và mọi máy): thay vì ép phím BACK vĩnh viễn ghi đè cả lệnh chạm khoảng trống/nút X, bộ chống kẹt popup nay luân phiên 6 cách thoát (Back -\u003e lệnh TAP gốc của engine -\u003e X đáy -\u003e chạm khoảng trống -\u003e X góc trên phải -\u003e mũi tên góc trái) và giữ nguyên nội dung phân tích để dễ theo dõi.",
-    "assetApiUrl":  "https://api.github.com/repos/truonggiangtvtk-cmd/topheroes-auto-releases/releases/assets/937731045"
+    "changelog":  "Sửa chuẩn OCR đọc \u0027Số lượng đạo cụ\u0027 bình năng lượng +25 NL và +50 NL: thêm bộ lọc đen-trắng tương phản cao (recognizeOutlinedWhiteCrop 3x) tách bỏ viền đen quanh chữ trắng để không bao giờ đọc nhầm số 3 thành 8 (239 -\u003e 289). Tự làm mới nhãn Kho mỗi lần quay lại app và bấm thẳng vào nhãn \u0027(Kho: N)\u0027 để điền nhanh.",
+    "assetApiUrl":  "https://api.github.com/repos/truonggiangtvtk-cmd/topheroes-auto-releases/releases/assets/938422517"
 }
