@@ -1,10 +1,10 @@
 {
-    "versionCode":  22,
-    "versionName":  "2026-12-25_v4",
-    "apkFileName":  "TopHeroesAuto_2026-12-25_v4.apk",
-    "downloadUrl":  "https://github.com/truonggiangtvtk-cmd/topheroes-auto-releases/releases/download/v2026-12-25_v4/TopHeroesAuto_2026-12-25_v4.apk",
-    "sha256":  "8716b2efbb84bf7151e8d768cdea52457fdcefd8291cdd9c22b2d83b1a4ab6de",
-    "sizeBytes":  49416417,
-    "changelog":  "Sửa chuẩn OCR đọc \u0027Số lượng đạo cụ\u0027 bình năng lượng +25 NL và +50 NL: thêm bộ lọc đen-trắng tương phản cao (recognizeOutlinedWhiteCrop 3x) tách bỏ viền đen quanh chữ trắng để không bao giờ đọc nhầm số 3 thành 8 (239 -\u003e 289). Tự làm mới nhãn Kho mỗi lần quay lại app và bấm thẳng vào nhãn \u0027(Kho: N)\u0027 để điền nhanh.",
-    "assetApiUrl":  "https://api.github.com/repos/truonggiangtvtk-cmd/topheroes-auto-releases/releases/assets/938422517"
+    "versionCode":  23,
+    "versionName":  "2026-12-25_v5",
+    "apkFileName":  "TopHeroesAuto_2026-12-25_v5.apk",
+    "downloadUrl":  "https://github.com/truonggiangtvtk-cmd/topheroes-auto-releases/releases/download/v2026-12-25_v5/TopHeroesAuto_2026-12-25_v5.apk",
+    "sha256":  "feb4fffcf80b33eca2a2b94289c6b5fe9e6d244999dcad6725a2cf3181bd0f41",
+    "sizeBytes":  49416661,
+    "changelog":  "Thêm 2 ô nhập điều kiện tùy chỉnh cho lượt mua thêm Xe Đỏ thứ 5 (1000 KC): Tối thiểu Mảnh Vàng (mặc định 2) và Tối thiểu Kim Cương (mặc định 300). Áp dụng đồng bộ cả khi quét thẻ Chat, chọn toa Thương Đội Hội, bảng chi tiết Xe Đỏ và log xác nhận.",
+    "assetApiUrl":  "https://api.github.com/repos/truonggiangtvtk-cmd/topheroes-auto-releases/releases/assets/938468981"
 }
