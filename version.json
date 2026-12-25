@@ -1,10 +1,10 @@
 {
-    "versionCode":  18,
-    "versionName":  "2026-12-24_v7",
-    "apkFileName":  "TopHeroesAuto_2026-12-24_v7.apk",
-    "downloadUrl":  "https://github.com/truonggiangtvtk-cmd/topheroes-auto-releases/releases/download/v2026-12-24_v7/TopHeroesAuto_2026-12-24_v7.apk",
-    "sha256":  "731ab422af7371700caa684b82f2f379b8e02da14bd70ac88a18767f43794c21",
+    "versionCode":  20,
+    "versionName":  "2026-12-25_v2",
+    "apkFileName":  "TopHeroesAuto_2026-12-25_v2.apk",
+    "downloadUrl":  "https://github.com/truonggiangtvtk-cmd/topheroes-auto-releases/releases/download/v2026-12-25_v2/TopHeroesAuto_2026-12-25_v2.apk",
+    "sha256":  "e06cf5836a9496f98717b73331b5e9549a270478d3254656835d8f6b140d6409",
     "sizeBytes":  49416417,
-    "changelog":  "Tăng tốc và chống ngắt quãng khi tập kết Rồng Đen / Boss Tuần: giảm thời gian chờ sau khi bấm nút đỏ Tập Kết (2s -\u003e 1s), không tự động đóng bảng boss_detail giữa chừng vì thông báo Chat/Xe Đỏ hoặc pha daily_collect (khi Xô \u0026 Tiệc đã xong 5/5).",
-    "assetApiUrl":  "https://api.github.com/repos/truonggiangtvtk-cmd/topheroes-auto-releases/releases/assets/933709739"
+    "changelog":  "Đồng bộ 100% quét động đa thiết bị (Samsung A8 Star, Xiaomi 17 Ultra, Mi Mix 3, K50 Pro): tự tìm tọa độ động bằng OCR + dải màu cho shop_buy_modal (MAX ^ \u0026 Mua), boss_detail (Tập Kết), march_setup (Đi), decideGuildTechDonate (Cống Hiến xanh), decideRubyMineDetail (Thu Thập trái), decideStaminaEmpty (Dùng xác nhận), và decideEssence (Chuyển Đổi). Khóa chặt không thoát pha quét Xô Nước Đá / Lễ Tạ Ơn khi đang chờ rút đội.",
+    "assetApiUrl":  "https://api.github.com/repos/truonggiangtvtk-cmd/topheroes-auto-releases/releases/assets/937711316"
 }
