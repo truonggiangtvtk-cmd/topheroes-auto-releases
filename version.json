@@ -1,10 +1,10 @@
 {
-    "versionCode":  30,
-    "versionName":  "2026-12-25_v12",
-    "apkFileName":  "TopHeroesAuto_2026-12-25_v12.apk",
-    "downloadUrl":  "https://github.com/truonggiangtvtk-cmd/topheroes-auto-releases/releases/download/v2026-12-25_v12/TopHeroesAuto_2026-12-25_v12.apk",
-    "sha256":  "3060c134f90739f79dacba536cde53639dd1c682b1649197e675df6acdd5e1d2",
+    "versionCode":  31,
+    "versionName":  "2026-12-25_v13",
+    "apkFileName":  "TopHeroesAuto_2026-12-25_v13.apk",
+    "downloadUrl":  "https://github.com/truonggiangtvtk-cmd/topheroes-auto-releases/releases/download/v2026-12-25_v13/TopHeroesAuto_2026-12-25_v13.apk",
+    "sha256":  "59427a9eff06e10472d87546b604511939cad6d6f94e61c691de39f6567aabba",
     "sizeBytes":  49469726,
-    "changelog":  "Bổ sung 2 sự kiện tuần Đế Quốc Hắc Ám Xâm Nhập \u0026 Boss Hội: hỗ trợ đặt lịch thủ công hoặc tự quét đếm ngược Event (lưu xuyên reset 09:00), tự rút đội đào tài nguyên khi đến giờ; Đế Quốc Hắc Ám tự Chi Viện thành đồng minh quanh nhà (bỏ qua thành đầy 7/7); Boss Hội tự mở Event -\u003e Đi -\u003e Tập Kết 1 lượt bằng Đội 4 (giữ Đội 1–3 tự vào tập kết).",
-    "assetApiUrl":  "https://api.github.com/repos/truonggiangtvtk-cmd/topheroes-auto-releases/releases/assets/939377507"
+    "changelog":  "Cải thiện Chi Viện trong Đế Quốc Hắc Ám Xâm Nhập: khóa chống trùng cả tọa độ X/Y lẫn tên người chơi (mỗi đội bắt buộc chi viện 1 thành đồng minh khác nhau, bỏ qua nếu đã có đội/đang chi viện), ưu tiên chọn thành gần tâm thành chính nhất và trượt biên ngắn giữ quanh nhà.",
+    "assetApiUrl":  "https://api.github.com/repos/truonggiangtvtk-cmd/topheroes-auto-releases/releases/assets/939399070"
 }
