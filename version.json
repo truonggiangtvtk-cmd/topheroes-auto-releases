@@ -1,10 +1,10 @@
 {
-    "versionCode":  27,
-    "versionName":  "2026-12-25_v9",
-    "apkFileName":  "TopHeroesAuto_2026-12-25_v9.apk",
-    "downloadUrl":  "https://github.com/truonggiangtvtk-cmd/topheroes-auto-releases/releases/download/v2026-12-25_v9/TopHeroesAuto_2026-12-25_v9.apk",
-    "sha256":  "9b304dad694f940640850bda6f7ebf96da70c77235befc28d8201a825b5acd03",
+    "versionCode":  28,
+    "versionName":  "2026-12-25_v10",
+    "apkFileName":  "TopHeroesAuto_2026-12-25_v10.apk",
+    "downloadUrl":  "https://github.com/truonggiangtvtk-cmd/topheroes-auto-releases/releases/download/v2026-12-25_v10/TopHeroesAuto_2026-12-25_v10.apk",
+    "sha256":  "4e125e5ce1893aaa02ef4488ffe7ceb59b7723e8dcf8b266b47b2bb9290d1ae2",
     "sizeBytes":  49435782,
-    "changelog":  "Thiết kế lại thanh điều khiển nổi với 3 nút chọn nhanh riêng biệt có icon và viền phát sáng rõ ràng: 👹 Boss thường, 🐉 Boss tuần, ⚡ Auto Boss (tự động ưu tiên Cá Voi → QĐ → Tuần → Thường), tách rõ bằng vạch ngăn với nút Tạm dừng/Dừng.",
-    "assetApiUrl":  "https://api.github.com/repos/truonggiangtvtk-cmd/topheroes-auto-releases/releases/assets/938787245"
+    "changelog":  "Sửa lỗi bỏ lỡ slot bảo kê Xe Đỏ lượt thứ 5 khi bộ đếm lượt miễn phí chưa đồng bộ (\u003c4): khi bất ngờ hiện hộp thoại xác nhận 1000 KC, bấm Hủy, đồng bộ Xe Đỏ 4/4 và giữ mở để kiểm tra lại phần thưởng (≥MV \u0026 ≥KC) thay vì khóa xe 90 phút.",
+    "assetApiUrl":  "https://api.github.com/repos/truonggiangtvtk-cmd/topheroes-auto-releases/releases/assets/938854205"
 }
