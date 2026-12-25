@@ -1,10 +1,10 @@
 {
-    "versionCode":  24,
-    "versionName":  "2026-12-25_v6",
-    "apkFileName":  "TopHeroesAuto_2026-12-25_v6.apk",
-    "downloadUrl":  "https://github.com/truonggiangtvtk-cmd/topheroes-auto-releases/releases/download/v2026-12-25_v6/TopHeroesAuto_2026-12-25_v6.apk",
-    "sha256":  "834c55db719ccf67f8484c61dd7479eab4196e02f55e53775e178402ba7016fc",
-    "sizeBytes":  49416661,
-    "changelog":  "Sửa lỗi kẹt trong Thành chính (nền tuyết bị nhận nhầm là đang tải, ẩn menu nhưng tưởng nút Thế Giới còn hiện); chọn động khoảng trống ít vật cản nhất để chạm hiện lại menu và thêm watchdog chống lặp \u0027đang tải\u0027.",
-    "assetApiUrl":  "https://api.github.com/repos/truonggiangtvtk-cmd/topheroes-auto-releases/releases/assets/938654049"
+    "versionCode":  25,
+    "versionName":  "2026-12-25_v7",
+    "apkFileName":  "TopHeroesAuto_2026-12-25_v7.apk",
+    "downloadUrl":  "https://github.com/truonggiangtvtk-cmd/topheroes-auto-releases/releases/download/v2026-12-25_v7/TopHeroesAuto_2026-12-25_v7.apk",
+    "sha256":  "68dad7a1d4b86ddbd409d592a5944fe5f031d448fbe4a6279f56a9bd3d145952",
+    "sizeBytes":  49433045,
+    "changelog":  "Sửa lỗi MIUI giữ trạng thái cũ \u0027com.miui.home\u0027 khiến bot tạm chờ dù game đang mở trên màn hình: xóa fgPkg cũ khi khởi chạy và tự quét OCR 1 khung hình (không chạm) để nhận diện game đang hiển thị và chạy tiếp.",
+    "assetApiUrl":  "https://api.github.com/repos/truonggiangtvtk-cmd/topheroes-auto-releases/releases/assets/938684966"
 }
