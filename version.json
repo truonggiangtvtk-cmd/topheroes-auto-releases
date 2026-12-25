@@ -1,10 +1,10 @@
 {
-    "versionCode":  25,
-    "versionName":  "2026-12-25_v7",
-    "apkFileName":  "TopHeroesAuto_2026-12-25_v7.apk",
-    "downloadUrl":  "https://github.com/truonggiangtvtk-cmd/topheroes-auto-releases/releases/download/v2026-12-25_v7/TopHeroesAuto_2026-12-25_v7.apk",
-    "sha256":  "68dad7a1d4b86ddbd409d592a5944fe5f031d448fbe4a6279f56a9bd3d145952",
+    "versionCode":  26,
+    "versionName":  "2026-12-25_v8",
+    "apkFileName":  "TopHeroesAuto_2026-12-25_v8.apk",
+    "downloadUrl":  "https://github.com/truonggiangtvtk-cmd/topheroes-auto-releases/releases/download/v2026-12-25_v8/TopHeroesAuto_2026-12-25_v8.apk",
+    "sha256":  "cfbb2406cf6204ce8cbed1846337b116deb97e43d9c0f3a7e9d8e20ec06ad3d6",
     "sizeBytes":  49433045,
-    "changelog":  "Sửa lỗi MIUI giữ trạng thái cũ \u0027com.miui.home\u0027 khiến bot tạm chờ dù game đang mở trên màn hình: xóa fgPkg cũ khi khởi chạy và tự quét OCR 1 khung hình (không chạm) để nhận diện game đang hiển thị và chạy tiếp.",
-    "assetApiUrl":  "https://api.github.com/repos/truonggiangtvtk-cmd/topheroes-auto-releases/releases/assets/938684966"
+    "changelog":  "Sửa lỗi gọi nhầm Đội 1 về đánh Boss Thế Giới dù đã đủ 5/5 lượt, thêm xác nhận chạm đúp nút 🎯 tránh bấm nhầm sang \u0027Chỉ Boss thường\u0027 khi bấm Tạm dừng, mở rộng nhận diện GMT cho màn hình ẩn menu và không ghi đè \u0027chạm khoảng trống\u0027 bằng BACK.",
+    "assetApiUrl":  "https://api.github.com/repos/truonggiangtvtk-cmd/topheroes-auto-releases/releases/assets/938756865"
 }
