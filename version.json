@@ -1,10 +1,10 @@
 {
-    "versionCode":  29,
-    "versionName":  "2026-12-25_v11",
-    "apkFileName":  "TopHeroesAuto_2026-12-25_v11.apk",
-    "downloadUrl":  "https://github.com/truonggiangtvtk-cmd/topheroes-auto-releases/releases/download/v2026-12-25_v11/TopHeroesAuto_2026-12-25_v11.apk",
-    "sha256":  "219d286c7a640fa4aca1af40540e564d0a03bc89801263c7e156fe70d000f386",
-    "sizeBytes":  49435782,
-    "changelog":  "Phân biệt chặt chẽ Xe Đỏ Thường (5 lượt/ngày = 4 miễn phí + 1 mua 1000 KC) với Xe Mùa Giải S5 (1 lượt/ngày, tuyệt đối không mua thêm KC) bằng cả bộ đếm X/4 vs X/1 và từ khóa + log [carriage_type_dbg]; đảm bảo Thủ Quân Ruby (5x/-25 NL) luôn được ưu tiên đánh trước các Boss thường (tự bù bình NL khi 10..24 NL).",
-    "assetApiUrl":  "https://api.github.com/repos/truonggiangtvtk-cmd/topheroes-auto-releases/releases/assets/938881520"
+    "versionCode":  30,
+    "versionName":  "2026-12-25_v12",
+    "apkFileName":  "TopHeroesAuto_2026-12-25_v12.apk",
+    "downloadUrl":  "https://github.com/truonggiangtvtk-cmd/topheroes-auto-releases/releases/download/v2026-12-25_v12/TopHeroesAuto_2026-12-25_v12.apk",
+    "sha256":  "3060c134f90739f79dacba536cde53639dd1c682b1649197e675df6acdd5e1d2",
+    "sizeBytes":  49469726,
+    "changelog":  "Bổ sung 2 sự kiện tuần Đế Quốc Hắc Ám Xâm Nhập \u0026 Boss Hội: hỗ trợ đặt lịch thủ công hoặc tự quét đếm ngược Event (lưu xuyên reset 09:00), tự rút đội đào tài nguyên khi đến giờ; Đế Quốc Hắc Ám tự Chi Viện thành đồng minh quanh nhà (bỏ qua thành đầy 7/7); Boss Hội tự mở Event -\u003e Đi -\u003e Tập Kết 1 lượt bằng Đội 4 (giữ Đội 1–3 tự vào tập kết).",
+    "assetApiUrl":  "https://api.github.com/repos/truonggiangtvtk-cmd/topheroes-auto-releases/releases/assets/939377507"
 }
