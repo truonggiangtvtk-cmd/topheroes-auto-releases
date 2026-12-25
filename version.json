@@ -1,10 +1,10 @@
 {
-    "versionCode":  28,
-    "versionName":  "2026-12-25_v10",
-    "apkFileName":  "TopHeroesAuto_2026-12-25_v10.apk",
-    "downloadUrl":  "https://github.com/truonggiangtvtk-cmd/topheroes-auto-releases/releases/download/v2026-12-25_v10/TopHeroesAuto_2026-12-25_v10.apk",
-    "sha256":  "4e125e5ce1893aaa02ef4488ffe7ceb59b7723e8dcf8b266b47b2bb9290d1ae2",
+    "versionCode":  29,
+    "versionName":  "2026-12-25_v11",
+    "apkFileName":  "TopHeroesAuto_2026-12-25_v11.apk",
+    "downloadUrl":  "https://github.com/truonggiangtvtk-cmd/topheroes-auto-releases/releases/download/v2026-12-25_v11/TopHeroesAuto_2026-12-25_v11.apk",
+    "sha256":  "219d286c7a640fa4aca1af40540e564d0a03bc89801263c7e156fe70d000f386",
     "sizeBytes":  49435782,
-    "changelog":  "Sửa lỗi bỏ lỡ slot bảo kê Xe Đỏ lượt thứ 5 khi bộ đếm lượt miễn phí chưa đồng bộ (\u003c4): khi bất ngờ hiện hộp thoại xác nhận 1000 KC, bấm Hủy, đồng bộ Xe Đỏ 4/4 và giữ mở để kiểm tra lại phần thưởng (≥MV \u0026 ≥KC) thay vì khóa xe 90 phút.",
-    "assetApiUrl":  "https://api.github.com/repos/truonggiangtvtk-cmd/topheroes-auto-releases/releases/assets/938854205"
+    "changelog":  "Phân biệt chặt chẽ Xe Đỏ Thường (5 lượt/ngày = 4 miễn phí + 1 mua 1000 KC) với Xe Mùa Giải S5 (1 lượt/ngày, tuyệt đối không mua thêm KC) bằng cả bộ đếm X/4 vs X/1 và từ khóa + log [carriage_type_dbg]; đảm bảo Thủ Quân Ruby (5x/-25 NL) luôn được ưu tiên đánh trước các Boss thường (tự bù bình NL khi 10..24 NL).",
+    "assetApiUrl":  "https://api.github.com/repos/truonggiangtvtk-cmd/topheroes-auto-releases/releases/assets/938881520"
 }
