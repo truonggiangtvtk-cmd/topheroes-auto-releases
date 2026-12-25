@@ -1,10 +1,10 @@
 {
-    "versionCode":  23,
-    "versionName":  "2026-12-25_v5",
-    "apkFileName":  "TopHeroesAuto_2026-12-25_v5.apk",
-    "downloadUrl":  "https://github.com/truonggiangtvtk-cmd/topheroes-auto-releases/releases/download/v2026-12-25_v5/TopHeroesAuto_2026-12-25_v5.apk",
-    "sha256":  "feb4fffcf80b33eca2a2b94289c6b5fe9e6d244999dcad6725a2cf3181bd0f41",
+    "versionCode":  24,
+    "versionName":  "2026-12-25_v6",
+    "apkFileName":  "TopHeroesAuto_2026-12-25_v6.apk",
+    "downloadUrl":  "https://github.com/truonggiangtvtk-cmd/topheroes-auto-releases/releases/download/v2026-12-25_v6/TopHeroesAuto_2026-12-25_v6.apk",
+    "sha256":  "834c55db719ccf67f8484c61dd7479eab4196e02f55e53775e178402ba7016fc",
     "sizeBytes":  49416661,
-    "changelog":  "Thêm 2 ô nhập điều kiện tùy chỉnh cho lượt mua thêm Xe Đỏ thứ 5 (1000 KC): Tối thiểu Mảnh Vàng (mặc định 2) và Tối thiểu Kim Cương (mặc định 300). Áp dụng đồng bộ cả khi quét thẻ Chat, chọn toa Thương Đội Hội, bảng chi tiết Xe Đỏ và log xác nhận.",
-    "assetApiUrl":  "https://api.github.com/repos/truonggiangtvtk-cmd/topheroes-auto-releases/releases/assets/938468981"
+    "changelog":  "Sửa lỗi kẹt trong Thành chính (nền tuyết bị nhận nhầm là đang tải, ẩn menu nhưng tưởng nút Thế Giới còn hiện); chọn động khoảng trống ít vật cản nhất để chạm hiện lại menu và thêm watchdog chống lặp \u0027đang tải\u0027.",
+    "assetApiUrl":  "https://api.github.com/repos/truonggiangtvtk-cmd/topheroes-auto-releases/releases/assets/938654049"
 }
