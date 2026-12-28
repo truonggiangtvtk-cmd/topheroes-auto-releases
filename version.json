@@ -1,10 +1,10 @@
 {
-    "versionCode":  39,
-    "versionName":  "2026-12-28_v6",
-    "apkFileName":  "TopHeroesAuto_2026-12-28_v6.apk",
-    "downloadUrl":  "https://github.com/truonggiangtvtk-cmd/topheroes-auto-releases/releases/download/v2026-12-28_v6/TopHeroesAuto_2026-12-28_v6.apk",
-    "sha256":  "ad288fbd5c8d3db9c17f95c4c855fa93c8c4cf98a6350961bb188ff8f13e4bbf",
+    "versionCode":  40,
+    "versionName":  "2026-12-28_v7",
+    "apkFileName":  "TopHeroesAuto_2026-12-28_v7.apk",
+    "downloadUrl":  "https://github.com/truonggiangtvtk-cmd/topheroes-auto-releases/releases/download/v2026-12-28_v7/TopHeroesAuto_2026-12-28_v7.apk",
+    "sha256":  "2466f02faaed9f6fc7c37d7715aa50ee2e11be799df5e33e25522ca888ffcfa2",
     "sizeBytes":  49519018,
-    "changelog":  "v2026-12-28_v6 (ma 39): Sua dut diem thu thap Xo Nuoc Da \u0026 Tiec Le Ta On: sau moi lan xuat quan thu 1 hop qua tu quet lai du 4 huong quanh Hoi den khi het sach (reset feast_pan_1..4), giu khoa cho rut doi khong de chat dinh ky/nhiem vu khac chen ngang (chi nhuong khi co Xe Do / Tui Loc / Tui Kim Cuong), va khong bo nham Tiec Ta On vi nhan Hop Qua Giang Sinh o nen sau.",
-    "assetApiUrl":  "https://api.github.com/repos/truonggiangtvtk-cmd/topheroes-auto-releases/releases/assets/956521707"
+    "changelog":  "v2026-12-28_v7 (ma 40): Sua dut diem loi Ap Trung Thu Cung (loai tru hop thoai Ap Thu Cung khoi pet_garden bang ca anh nen kem paperRatio\u003e=0.40 khi OCR hut chu trang tren dai nau, tu do nut xanh Xac nhan va ghi log [pet_garden_dbg]/[pet_hatch_popup]); xoa co lech camera Nha Kho sau khi roi Vuon Thu Cung tranh bam nham trang tri an menu khi tim Xuong Thuc An.",
+    "assetApiUrl":  "https://api.github.com/repos/truonggiangtvtk-cmd/topheroes-auto-releases/releases/assets/956832559"
 }
