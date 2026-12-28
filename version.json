@@ -1,10 +1,10 @@
 {
-    "versionCode":  40,
-    "versionName":  "2026-12-28_v7",
-    "apkFileName":  "TopHeroesAuto_2026-12-28_v7.apk",
-    "downloadUrl":  "https://github.com/truonggiangtvtk-cmd/topheroes-auto-releases/releases/download/v2026-12-28_v7/TopHeroesAuto_2026-12-28_v7.apk",
-    "sha256":  "2466f02faaed9f6fc7c37d7715aa50ee2e11be799df5e33e25522ca888ffcfa2",
+    "versionCode":  41,
+    "versionName":  "2026-12-28_v8",
+    "apkFileName":  "TopHeroesAuto_2026-12-28_v8.apk",
+    "downloadUrl":  "https://github.com/truonggiangtvtk-cmd/topheroes-auto-releases/releases/download/v2026-12-28_v8/TopHeroesAuto_2026-12-28_v8.apk",
+    "sha256":  "59dde38ef9893c671424fe07cc2642b1bc9abdaeba93bf5807f18cdad1972e2a",
     "sizeBytes":  49519018,
-    "changelog":  "v2026-12-28_v7 (ma 40): Sua dut diem loi Ap Trung Thu Cung (loai tru hop thoai Ap Thu Cung khoi pet_garden bang ca anh nen kem paperRatio\u003e=0.40 khi OCR hut chu trang tren dai nau, tu do nut xanh Xac nhan va ghi log [pet_garden_dbg]/[pet_hatch_popup]); xoa co lech camera Nha Kho sau khi roi Vuon Thu Cung tranh bam nham trang tri an menu khi tim Xuong Thuc An.",
-    "assetApiUrl":  "https://api.github.com/repos/truonggiangtvtk-cmd/topheroes-auto-releases/releases/assets/956832559"
+    "changelog":  "v2026-12-28_v8 (ma 41): Nang cap do dong OCR + tam cum mau (fb.pixels sieu nhe, giu fallback L.* phia sau) cho ca 5 cum chinh de tu thich nghi moi dien thoai (K50 Pro, A8 Star, Mi Mix 3, Xiaomi 17 Ultra): Hoi (Qua/Tro Giup/Cong Nghe/Tiem), Tim Kiem (tab Thu Thap/Tap Ket + nut Tim Kiem), Hoi Nang Luong (nut Dung + X do), Danh sach Doi (4/4), tab con Qua Hoi \u0026 Chat + nut X do Nhiem vu/Boss Hoi.",
+    "assetApiUrl":  "https://api.github.com/repos/truonggiangtvtk-cmd/topheroes-auto-releases/releases/assets/956886066"
 }
