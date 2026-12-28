@@ -1,10 +1,10 @@
 {
-    "versionCode":  33,
-    "versionName":  "2026-12-25_v15",
-    "apkFileName":  "TopHeroesAuto_2026-12-25_v15.apk",
-    "downloadUrl":  "https://github.com/truonggiangtvtk-cmd/topheroes-auto-releases/releases/download/v2026-12-25_v15/TopHeroesAuto_2026-12-25_v15.apk",
-    "sha256":  "79da088940ba761315630caa788ac7d408dcc887e2d1e1388ad00dd3a2f63664",
-    "sizeBytes":  49469526,
-    "changelog":  "Sá»­a dá»©t Ä‘iá»ƒm lá»—i láº·p báº¥m tab Äáº¿ Quá»‘c Háº¯c Ãm XÃ¢m Nháº­p khi tá»± quÃ©t lá»‹ch Event: nháº­n diá»‡n trang Ä‘ang má»Ÿ qua khung viá»n cam tab Ä‘Ã¡y + body text phÃ­a trÃªn, Ä‘á»c Ä‘áº¿m ngÆ°á»£c báº±ng crop zoom + BW outline OCR, quÃ©t cáº£ 2 sá»± kiá»‡n trong 1 lÆ°á»£t má»Ÿ Event (1 láº§n/ngÃ y). Gá»¡ Ã´ tá»± sá»­a giá», hiá»ƒn thá»‹ lá»‹ch tá»± quÃ©t + thá»i gian cÃ²n láº¡i trá»±c tiáº¿p trÃªn app kÃ¨m nÃºt \u0027QuÃ©t cáº­p nháº­t lá»‹ch 2 sá»± kiá»‡n ngay\u0027.",
-    "assetApiUrl":  "https://api.github.com/repos/truonggiangtvtk-cmd/topheroes-auto-releases/releases/assets/939890233"
+    "versionCode":  35,
+    "versionName":  "2026-12-28_v2",
+    "apkFileName":  "TopHeroesAuto_2026-12-28_v2.apk",
+    "downloadUrl":  "https://github.com/truonggiangtvtk-cmd/topheroes-auto-releases/releases/download/v2026-12-28_v2/TopHeroesAuto_2026-12-28_v2.apk",
+    "sha256":  "62e73656be06809b25a9d34b85bc6c5f6d578f28eb11656e205316b668564fa7",
+    "sizeBytes":  49502634,
+    "changelog":  "v2026-12-28_v2 (ma 35): Tu dong mo game va uu tien #1 dong bo ngay lich 2 su kien tuan (De Quoc Hac Am \u0026 Boss Hoi); sua nhan dien trang Boss Hoi; sua loi luot Xe Do thuong thu 5 (1000 KC: nhan manh vang/kim cuong vien vang, OCR chu trang vien den, bo chan som trong Chat, bypass history mo lai); them nut xuat/chia se file log zip (Zalo/Telegram/Messenger) va luu Downloads; sua loi Rồng Đen bi khoa nham slot far_right.",
+    "assetApiUrl":  "https://api.github.com/repos/truonggiangtvtk-cmd/topheroes-auto-releases/releases/assets/956025709"
 }
