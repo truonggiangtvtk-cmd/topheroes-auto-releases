@@ -1,10 +1,10 @@
 {
-    "versionCode":  36,
-    "versionName":  "2026-12-28_v3",
-    "apkFileName":  "TopHeroesAuto_2026-12-28_v3.apk",
-    "downloadUrl":  "https://github.com/truonggiangtvtk-cmd/topheroes-auto-releases/releases/download/v2026-12-28_v3/TopHeroesAuto_2026-12-28_v3.apk",
-    "sha256":  "624605f87cdd23d21806b495462ae4bd4444f6e4262979a7252ed31b5ab5c381",
+    "versionCode":  37,
+    "versionName":  "2026-12-28_v4",
+    "apkFileName":  "TopHeroesAuto_2026-12-28_v4.apk",
+    "downloadUrl":  "https://github.com/truonggiangtvtk-cmd/topheroes-auto-releases/releases/download/v2026-12-28_v4/TopHeroesAuto_2026-12-28_v4.apk",
+    "sha256":  "92838cbceee29fe7e59a9e16b771876f23c072cd3af12f682edbc2b91f3703f7",
     "sizeBytes":  49502634,
-    "changelog":  "v2026-12-28_v3 (ma 36): Tu dong bam icon Tui Loc mau do o goc tren ben phai (duoi Thong bao Hoi) trong Chat de nhay thang toi va nhan het Tui Loc con sot; uu tien quet the truoc khi bam nhay tin nhan moi va chong tu cuon xuong sau khi vua nhay toi Tui Loc. Bao gom day du cac ban sua tu v1-v2.",
-    "assetApiUrl":  "https://api.github.com/repos/truonggiangtvtk-cmd/topheroes-auto-releases/releases/assets/956050963"
+    "changelog":  "v2026-12-28_v4 (ma 37): Sua dut diem loi khong mua duoc do trong Tiem Diem \u0026 Tiem Hoi tren Samsung Galaxy A8 Star (18.5:9): do vung nut xanh Mua dong (khong bi roi vao popup Nhan de tiep tuc dong mat bang mua), chon dung cum nut xanh ngoai cung ben phai (\u003c\u003c^\u003e\u003e MAX thay vi bam nham nut +), them rescue trong popup va ghi day du log [pgshop]/[shop_buy_dbg].",
+    "assetApiUrl":  "https://api.github.com/repos/truonggiangtvtk-cmd/topheroes-auto-releases/releases/assets/956433351"
 }
