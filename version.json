@@ -1,10 +1,10 @@
 {
-    "versionCode":  42,
-    "versionName":  "2026-12-28_v9",
-    "apkFileName":  "TopHeroesAuto_2026-12-28_v9.apk",
-    "downloadUrl":  "https://github.com/truonggiangtvtk-cmd/topheroes-auto-releases/releases/download/v2026-12-28_v9/TopHeroesAuto_2026-12-28_v9.apk",
-    "sha256":  "464a9597038ed8460db39a48a38919a61662dc88a352b499a64958861c2944c3",
+    "versionCode":  43,
+    "versionName":  "2026-12-28_v10",
+    "apkFileName":  "TopHeroesAuto_2026-12-28_v10.apk",
+    "downloadUrl":  "https://github.com/truonggiangtvtk-cmd/topheroes-auto-releases/releases/download/v2026-12-28_v10/TopHeroesAuto_2026-12-28_v10.apk",
+    "sha256":  "1ba9123562e0b5c6fd0257dccf8fbd7aef834b07787626a98cb2db95133b62ee",
     "sizeBytes":  49519726,
-    "changelog":  "v2026-12-28_v9 (ma 42): Them nut Tat Tap Ket Quai ngay tren thanh dieu khien noi (van giu chay Chat / Xe do / Tui Loc / Nhiem vu / Dao Ruby binh thuong); giam nhe do rong nhan tren thanh noi cho gon dep tren moi may.",
-    "assetApiUrl":  "https://api.github.com/repos/truonggiangtvtk-cmd/topheroes-auto-releases/releases/assets/956916106"
+    "changelog":  "Cập nhật và sửa lỗi Top Heroes Auto.",
+    "assetApiUrl":  "https://api.github.com/repos/truonggiangtvtk-cmd/topheroes-auto-releases/releases/assets/957610345"
 }
