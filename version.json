@@ -1,10 +1,10 @@
 {
-    "versionCode":  38,
-    "versionName":  "2026-12-28_v5",
-    "apkFileName":  "TopHeroesAuto_2026-12-28_v5.apk",
-    "downloadUrl":  "https://github.com/truonggiangtvtk-cmd/topheroes-auto-releases/releases/download/v2026-12-28_v5/TopHeroesAuto_2026-12-28_v5.apk",
-    "sha256":  "7d71a99f83bf036f609d30493391b4659ac19ad62cfe701393a1f21d067490cd",
-    "sizeBytes":  49502634,
-    "changelog":  "v2026-12-28_v5 (ma 38): Sua loi thieu tab De Quoc Hac Am chan luon dong bo Boss Hoi (tu bo qua 2h \u0026 nhay thang sang quet lich Boss Hoi); loai tru trang tong quan Su Kien Can Lam khoi nhan dien Boss Hoi; ep uu tien #1 dong bo lich vuot len truoc ca Chat; khoa Boss The Gioi khi da du 5/5 luot hom nay tranh rut nham doi dao mo Ruby.",
-    "assetApiUrl":  "https://api.github.com/repos/truonggiangtvtk-cmd/topheroes-auto-releases/releases/assets/956496691"
+    "versionCode":  39,
+    "versionName":  "2026-12-28_v6",
+    "apkFileName":  "TopHeroesAuto_2026-12-28_v6.apk",
+    "downloadUrl":  "https://github.com/truonggiangtvtk-cmd/topheroes-auto-releases/releases/download/v2026-12-28_v6/TopHeroesAuto_2026-12-28_v6.apk",
+    "sha256":  "ad288fbd5c8d3db9c17f95c4c855fa93c8c4cf98a6350961bb188ff8f13e4bbf",
+    "sizeBytes":  49519018,
+    "changelog":  "v2026-12-28_v6 (ma 39): Sua dut diem thu thap Xo Nuoc Da \u0026 Tiec Le Ta On: sau moi lan xuat quan thu 1 hop qua tu quet lai du 4 huong quanh Hoi den khi het sach (reset feast_pan_1..4), giu khoa cho rut doi khong de chat dinh ky/nhiem vu khac chen ngang (chi nhuong khi co Xe Do / Tui Loc / Tui Kim Cuong), va khong bo nham Tiec Ta On vi nhan Hop Qua Giang Sinh o nen sau.",
+    "assetApiUrl":  "https://api.github.com/repos/truonggiangtvtk-cmd/topheroes-auto-releases/releases/assets/956521707"
 }
