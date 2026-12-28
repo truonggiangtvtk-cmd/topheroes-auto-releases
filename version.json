@@ -1,10 +1,10 @@
 {
-    "versionCode":  35,
-    "versionName":  "2026-12-28_v2",
-    "apkFileName":  "TopHeroesAuto_2026-12-28_v2.apk",
-    "downloadUrl":  "https://github.com/truonggiangtvtk-cmd/topheroes-auto-releases/releases/download/v2026-12-28_v2/TopHeroesAuto_2026-12-28_v2.apk",
-    "sha256":  "62e73656be06809b25a9d34b85bc6c5f6d578f28eb11656e205316b668564fa7",
+    "versionCode":  36,
+    "versionName":  "2026-12-28_v3",
+    "apkFileName":  "TopHeroesAuto_2026-12-28_v3.apk",
+    "downloadUrl":  "https://github.com/truonggiangtvtk-cmd/topheroes-auto-releases/releases/download/v2026-12-28_v3/TopHeroesAuto_2026-12-28_v3.apk",
+    "sha256":  "624605f87cdd23d21806b495462ae4bd4444f6e4262979a7252ed31b5ab5c381",
     "sizeBytes":  49502634,
-    "changelog":  "v2026-12-28_v2 (ma 35): Tu dong mo game va uu tien #1 dong bo ngay lich 2 su kien tuan (De Quoc Hac Am \u0026 Boss Hoi); sua nhan dien trang Boss Hoi; sua loi luot Xe Do thuong thu 5 (1000 KC: nhan manh vang/kim cuong vien vang, OCR chu trang vien den, bo chan som trong Chat, bypass history mo lai); them nut xuat/chia se file log zip (Zalo/Telegram/Messenger) va luu Downloads; sua loi Rồng Đen bi khoa nham slot far_right.",
-    "assetApiUrl":  "https://api.github.com/repos/truonggiangtvtk-cmd/topheroes-auto-releases/releases/assets/956025709"
+    "changelog":  "v2026-12-28_v3 (ma 36): Tu dong bam icon Tui Loc mau do o goc tren ben phai (duoi Thong bao Hoi) trong Chat de nhay thang toi va nhan het Tui Loc con sot; uu tien quet the truoc khi bam nhay tin nhan moi va chong tu cuon xuong sau khi vua nhay toi Tui Loc. Bao gom day du cac ban sua tu v1-v2.",
+    "assetApiUrl":  "https://api.github.com/repos/truonggiangtvtk-cmd/topheroes-auto-releases/releases/assets/956050963"
 }
