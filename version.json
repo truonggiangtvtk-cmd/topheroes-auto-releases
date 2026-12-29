@@ -1,10 +1,10 @@
 {
-    "versionCode":  54,
-    "versionName":  "2026-12-29_v8",
-    "apkFileName":  "TopHeroesAuto_2026-12-29_v8.apk",
-    "downloadUrl":  "https://github.com/truonggiangtvtk-cmd/topheroes-auto-releases/releases/download/v2026-12-29_v8/TopHeroesAuto_2026-12-29_v8.apk",
-    "sha256":  "adeacf42809f466ce25ce428d6e7aa2542def4ff3c2818bedb254d1bf93bf34a",
+    "versionCode":  55,
+    "versionName":  "2026-12-29_v9",
+    "apkFileName":  "TopHeroesAuto_2026-12-29_v9.apk",
+    "downloadUrl":  "https://github.com/truonggiangtvtk-cmd/topheroes-auto-releases/releases/download/v2026-12-29_v9/TopHeroesAuto_2026-12-29_v9.apk",
+    "sha256":  "4cf6c1e64f97e2a36572721b92230d21f1edcf11d2588a15919eb34eb9c07ead",
     "sizeBytes":  49552494,
-    "changelog":  "v8 (2026-12-29) — Bản vá tổng hợp từ kiểm chứng live v7: (1) Fix Túi Phúc Hội bị bấm lặp: đồng bộ key bag: giữa OCR 1x \u0026 quét sâu 2x (loại bỏ k/N \u0026 ny bucket), thêm skippedBagYs chặn quét sâu bấm lại thẻ đã skip, bắt lỗi OCR \u0027lo ai\u0027; (2) Fix Tiệm Điểm -\u003e Trang trí -\u003e \u0027+\u0027: nhận diện riêng tab \u0027Ngọc \u0026 Kim Cương\u0027 để bấm đúng tab \u0027Tiệm Điểm\u0027 (x=385..565, cx=475), bắt buộc thấy chữ \u0027Trang trí\u0027 trước khi dò nút xanh \u0027+\u0027 (blue\u003e=0.22) \u0026 tự kiểm tra lại 8 Xu Trang Trí miễn phí hôm nay; (3) Fix modal \u0027Thần Thoại Thương Đội\u0027 nổi đè trên Chat bị chặn bởi !hasChatHeader dẫn đến đóng nhầm bằng nút X đỏ.",
-    "assetApiUrl":  "https://api.github.com/repos/truonggiangtvtk-cmd/topheroes-auto-releases/releases/assets/963619045"
+    "changelog":  "v9 (2026-12-29) — Bản vá tổng hợp: (1) Sửa tâm bấm nút xanh \u0027+\u0027 trong Tiệm Điểm -\u003e Trang trí (dùng centroid toàn bộ cụm pixel xanh dương b\u003e=175 thay vì mép phải x=338 ở v8) \u0026 tự chạy lại lấy 8 Xu Trang Trí miễn phí (deco_free_coin_v3_done); (2) Bổ sung xử lý bảng \u0027Tinh Thể Địa Mạch\u0027 khi nhận Túi Phúc Hội: tự chọn tối đa (nếu có chữ MAX/Tối đa/Tất cả) và quyên góp hết (tối đa 6 lần bấm, tuyệt đối không chạm VND/Kim Cương) kèm log [leyline_crystal_dbg]; loại trừ khỏi guild_tech_donate.",
+    "assetApiUrl":  "https://api.github.com/repos/truonggiangtvtk-cmd/topheroes-auto-releases/releases/assets/963851872"
 }
