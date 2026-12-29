@@ -1,10 +1,10 @@
 {
-    "versionCode":  53,
-    "versionName":  "2026-12-29_v7",
-    "apkFileName":  "TopHeroesAuto_2026-12-29_v7.apk",
-    "downloadUrl":  "https://github.com/truonggiangtvtk-cmd/topheroes-auto-releases/releases/download/v2026-12-29_v7/TopHeroesAuto_2026-12-29_v7.apk",
-    "sha256":  "33bfd9643dae86ac27eaa48756b83ce329b167a8c6d89d6355589b756bc7e7bb",
-    "sizeBytes":  49536110,
-    "changelog":  "v7 (2026-12-29) — Bản vá tổng hợp 4 lỗi cốt lõi: (1) Bổ sung nhận diện \u0026 quét sâu 2x thẻ \u0027Túi Phúc Hội (k/25)\u0027 / Túi Cầu May (cùng Túi Lộc \u0026 Túi Kim Cương) trong Chat Hội/Thế Giới \u0026 thanh chat đáy, lọc bỏ dòng thông báo \u0027đã dùng Xu Vàng Hội mua\u0027; (2) Sửa trọn vẹn luồng Trộm Rương Vàng (Rương Trù Phú / Mạo Hiểm / Khám Phá / Thu Thập): nhảy từ Chat tới tọa độ rương sẽ bấm thẳng vào rương/hộp quà để nhấn \u0027Trộm\u0027 ngay (KHÔNG cần điều đội, chạy cả khi 4/4 đội đào Ruby \u0026 cạn NL), khóa dedup theo tọa độ (X,Y) TTL 15p chống bấm lặp do đồng hồ chat nhảy giây, giới hạn tự khóa 5/5 lượt/ngày \u0026 bỏ qua rương chỉ còn nút Chia sẻ; (3) Thêm nhiệm vụ ngày mới: Tiệm Điểm -\u003e Trang trí -\u003e bấm dấu \u0027+\u0027 (có chấm đỏ) -\u003e Tiệm Đồ Trang Trí -\u003e nhận \u00278 Xu Trang Trí\u0027 Miễn Phí (khóa an toàn OCR 2x tuyệt đối không chạm VND/giá tiền); (4) Fix Thưởng Treo Máy bấm BACK 3 lần thoát lố sang màn hình phụ.",
-    "assetApiUrl":  "https://api.github.com/repos/truonggiangtvtk-cmd/topheroes-auto-releases/releases/assets/963547054"
+    "versionCode":  54,
+    "versionName":  "2026-12-29_v8",
+    "apkFileName":  "TopHeroesAuto_2026-12-29_v8.apk",
+    "downloadUrl":  "https://github.com/truonggiangtvtk-cmd/topheroes-auto-releases/releases/download/v2026-12-29_v8/TopHeroesAuto_2026-12-29_v8.apk",
+    "sha256":  "adeacf42809f466ce25ce428d6e7aa2542def4ff3c2818bedb254d1bf93bf34a",
+    "sizeBytes":  49552494,
+    "changelog":  "v8 (2026-12-29) — Bản vá tổng hợp từ kiểm chứng live v7: (1) Fix Túi Phúc Hội bị bấm lặp: đồng bộ key bag: giữa OCR 1x \u0026 quét sâu 2x (loại bỏ k/N \u0026 ny bucket), thêm skippedBagYs chặn quét sâu bấm lại thẻ đã skip, bắt lỗi OCR \u0027lo ai\u0027; (2) Fix Tiệm Điểm -\u003e Trang trí -\u003e \u0027+\u0027: nhận diện riêng tab \u0027Ngọc \u0026 Kim Cương\u0027 để bấm đúng tab \u0027Tiệm Điểm\u0027 (x=385..565, cx=475), bắt buộc thấy chữ \u0027Trang trí\u0027 trước khi dò nút xanh \u0027+\u0027 (blue\u003e=0.22) \u0026 tự kiểm tra lại 8 Xu Trang Trí miễn phí hôm nay; (3) Fix modal \u0027Thần Thoại Thương Đội\u0027 nổi đè trên Chat bị chặn bởi !hasChatHeader dẫn đến đóng nhầm bằng nút X đỏ.",
+    "assetApiUrl":  "https://api.github.com/repos/truonggiangtvtk-cmd/topheroes-auto-releases/releases/assets/963619045"
 }
