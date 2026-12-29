@@ -1,10 +1,10 @@
 {
-    "versionCode":  51,
-    "versionName":  "2026-12-29_v5",
-    "apkFileName":  "TopHeroesAuto_2026-12-29_v5.apk",
-    "downloadUrl":  "https://github.com/truonggiangtvtk-cmd/topheroes-auto-releases/releases/download/v2026-12-29_v5/TopHeroesAuto_2026-12-29_v5.apk",
-    "sha256":  "381998c58515cbcb0a26d91cd25d4f3fe4e08a07e6410785eb12d38851c464bb",
+    "versionCode":  52,
+    "versionName":  "2026-12-29_v6",
+    "apkFileName":  "TopHeroesAuto_2026-12-29_v6.apk",
+    "downloadUrl":  "https://github.com/truonggiangtvtk-cmd/topheroes-auto-releases/releases/download/v2026-12-29_v6/TopHeroesAuto_2026-12-29_v6.apk",
+    "sha256":  "5e0467a651d4531a9bec8e56353278bdf3b2b2e704c7a7dcf926c11ba6a6040d",
     "sizeBytes":  49536110,
-    "changelog":  "Cập nhật và sửa lỗi Top Heroes Auto.",
-    "assetApiUrl":  "https://api.github.com/repos/truonggiangtvtk-cmd/topheroes-auto-releases/releases/assets/963073268"
+    "changelog":  "v6 (2026-12-29) — Bản vá tổng hợp: (1) Bổ sung nhận diện \u0027Rương Trù Phú\u0027 (Rương Vàng 5★) và các biến thể rương quý trong cả checkBottomChatAlert, scanChatMessages \u0026 chest_detail; (2) Fix lỗi bảng Thần Thoại Thương Đội (Xe Đỏ) bị nhận nhầm thành popup và đóng bằng nút X đỏ (bổ sung từ khóa so lan giao dich, giao dich con lai, thoi gian den, qua danh cho doi truong).",
+    "assetApiUrl":  "https://api.github.com/repos/truonggiangtvtk-cmd/topheroes-auto-releases/releases/assets/963430587"
 }
