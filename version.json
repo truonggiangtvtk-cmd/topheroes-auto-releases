@@ -1,10 +1,10 @@
 {
-    "versionCode":  52,
-    "versionName":  "2026-12-29_v6",
-    "apkFileName":  "TopHeroesAuto_2026-12-29_v6.apk",
-    "downloadUrl":  "https://github.com/truonggiangtvtk-cmd/topheroes-auto-releases/releases/download/v2026-12-29_v6/TopHeroesAuto_2026-12-29_v6.apk",
-    "sha256":  "5e0467a651d4531a9bec8e56353278bdf3b2b2e704c7a7dcf926c11ba6a6040d",
+    "versionCode":  53,
+    "versionName":  "2026-12-29_v7",
+    "apkFileName":  "TopHeroesAuto_2026-12-29_v7.apk",
+    "downloadUrl":  "https://github.com/truonggiangtvtk-cmd/topheroes-auto-releases/releases/download/v2026-12-29_v7/TopHeroesAuto_2026-12-29_v7.apk",
+    "sha256":  "33bfd9643dae86ac27eaa48756b83ce329b167a8c6d89d6355589b756bc7e7bb",
     "sizeBytes":  49536110,
-    "changelog":  "v6 (2026-12-29) — Bản vá tổng hợp: (1) Bổ sung nhận diện \u0027Rương Trù Phú\u0027 (Rương Vàng 5★) và các biến thể rương quý trong cả checkBottomChatAlert, scanChatMessages \u0026 chest_detail; (2) Fix lỗi bảng Thần Thoại Thương Đội (Xe Đỏ) bị nhận nhầm thành popup và đóng bằng nút X đỏ (bổ sung từ khóa so lan giao dich, giao dich con lai, thoi gian den, qua danh cho doi truong).",
-    "assetApiUrl":  "https://api.github.com/repos/truonggiangtvtk-cmd/topheroes-auto-releases/releases/assets/963430587"
+    "changelog":  "v7 (2026-12-29) — Bản vá tổng hợp 4 lỗi cốt lõi: (1) Bổ sung nhận diện \u0026 quét sâu 2x thẻ \u0027Túi Phúc Hội (k/25)\u0027 / Túi Cầu May (cùng Túi Lộc \u0026 Túi Kim Cương) trong Chat Hội/Thế Giới \u0026 thanh chat đáy, lọc bỏ dòng thông báo \u0027đã dùng Xu Vàng Hội mua\u0027; (2) Sửa trọn vẹn luồng Trộm Rương Vàng (Rương Trù Phú / Mạo Hiểm / Khám Phá / Thu Thập): nhảy từ Chat tới tọa độ rương sẽ bấm thẳng vào rương/hộp quà để nhấn \u0027Trộm\u0027 ngay (KHÔNG cần điều đội, chạy cả khi 4/4 đội đào Ruby \u0026 cạn NL), khóa dedup theo tọa độ (X,Y) TTL 15p chống bấm lặp do đồng hồ chat nhảy giây, giới hạn tự khóa 5/5 lượt/ngày \u0026 bỏ qua rương chỉ còn nút Chia sẻ; (3) Thêm nhiệm vụ ngày mới: Tiệm Điểm -\u003e Trang trí -\u003e bấm dấu \u0027+\u0027 (có chấm đỏ) -\u003e Tiệm Đồ Trang Trí -\u003e nhận \u00278 Xu Trang Trí\u0027 Miễn Phí (khóa an toàn OCR 2x tuyệt đối không chạm VND/giá tiền); (4) Fix Thưởng Treo Máy bấm BACK 3 lần thoát lố sang màn hình phụ.",
+    "assetApiUrl":  "https://api.github.com/repos/truonggiangtvtk-cmd/topheroes-auto-releases/releases/assets/963547054"
 }
