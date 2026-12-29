@@ -1,10 +1,10 @@
 {
-    "versionCode":  50,
-    "versionName":  "2026-12-29_v4",
-    "apkFileName":  "TopHeroesAuto_2026-12-29_v4.apk",
-    "downloadUrl":  "https://github.com/truonggiangtvtk-cmd/topheroes-auto-releases/releases/download/v2026-12-29_v4/TopHeroesAuto_2026-12-29_v4.apk",
-    "sha256":  "89fc266ec173a2dca07cb3b513e53ddca4cc4b7ff8bcb28e26a3d4257f8b9e7b",
+    "versionCode":  51,
+    "versionName":  "2026-12-29_v5",
+    "apkFileName":  "TopHeroesAuto_2026-12-29_v5.apk",
+    "downloadUrl":  "https://github.com/truonggiangtvtk-cmd/topheroes-auto-releases/releases/download/v2026-12-29_v5/TopHeroesAuto_2026-12-29_v5.apk",
+    "sha256":  "381998c58515cbcb0a26d91cd25d4f3fe4e08a07e6410785eb12d38851c464bb",
     "sizeBytes":  49536110,
     "changelog":  "Cập nhật và sửa lỗi Top Heroes Auto.",
-    "assetApiUrl":  "https://api.github.com/repos/truonggiangtvtk-cmd/topheroes-auto-releases/releases/assets/962993618"
+    "assetApiUrl":  "https://api.github.com/repos/truonggiangtvtk-cmd/topheroes-auto-releases/releases/assets/963073268"
 }
