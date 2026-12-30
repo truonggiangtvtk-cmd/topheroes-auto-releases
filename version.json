@@ -1,10 +1,10 @@
 {
-    "versionCode":  57,
-    "versionName":  "2026-12-30_v2",
-    "apkFileName":  "TopHeroesAuto_2026-12-30_v2.apk",
-    "downloadUrl":  "https://github.com/truonggiangtvtk-cmd/topheroes-auto-releases/releases/download/v2026-12-30_v2/TopHeroesAuto_2026-12-30_v2.apk",
-    "sha256":  "5708b1e2a3805736baaa79d68247a60ab64df02a00424f2e50aee09eed5a95e2",
+    "versionCode":  58,
+    "versionName":  "2026-12-30_v3",
+    "apkFileName":  "TopHeroesAuto_2026-12-30_v3.apk",
+    "downloadUrl":  "https://github.com/truonggiangtvtk-cmd/topheroes-auto-releases/releases/download/v2026-12-30_v3/TopHeroesAuto_2026-12-30_v3.apk",
+    "sha256":  "92a733881ae7b1771af185c9c5757d6e0df9013a5d86f219d3e714455bc07f85",
     "sizeBytes":  49552494,
-    "changelog":  "v2 (2026-12-30) — Sửa 5 lỗi thực tế từ log K50 Pro sáng 30/12 (đã xác minh nhận xong 8 Xu Trang Trí miễn phí ở v1!): (1) Sửa lỗi ẩn menu Thành chính (L8220) tự bấm khoảng trống đóng Xưởng Thức Ăn sau 1.3s ngay khi vừa chạm trúng Xưởng (09:34 \u0026 10:06); (2) Túi Lộc / Túi Phúc Hội: tách bộ đếm icon góc trên phải riêng cho từng tab Hội / Thế Giới, lọc khẩu hiệu/tiêu đề khỏi khóa người gửi (\u0027de cung phat trien nhe\u0027), tránh đụng khóa tuiphuc khi thiếu tên người gửi, thêm \u0027tui phuc / cau may\u0027 vào popup \u0026 nới ngưỡng icon đỏ kèm [lucky_bag_icon_dbg]; (3) Thương Đội Hội: sửa lỗi bấm 1 lần nhưng cộng +2 lượt Xe Đỏ (09:24 1/5-\u003e3/5) khi chưa lên được/hết chỗ — chỉ cộng sau khi xác nhận lên xe hoặc đồng bộ từ bộ đếm thật; (4) Chống kẹt vòng lặp \u0027đang tải\u0027 sáng (10:18 lặp 96 lần): thêm phím Back mỗi 6 vòng từ lần 12 \u0026 thoát góc phải đáy; (5) Đóng bảng Thưởng Treo Máy nhanh bằng chạm khoảng trống trước thay vì bấm Back thừa.",
-    "assetApiUrl":  "https://api.github.com/repos/truonggiangtvtk-cmd/topheroes-auto-releases/releases/assets/969647382"
+    "changelog":  "v3 (2026-12-30) — Đo trực tiếp pixel trên K50 Pro \u0026 sửa dứt điểm 5 lỗi: (1) Công Nghệ Hội (trượt 6/6 lượt sáng nay): nhận diện tab vàng sáng RGB(254,229,120) bằng avgLum\u003e=178, bắt vòng tròn 👍 đỏ san hô (coralRedRatio\u003e=0.025, 423 vs 36!) + mũi tên xanh (greenRatio\u003e=0.035), nới regex k/N, tự cuộn xuống 1 lần \u0026 thêm [guild_tech_dbg]; (2) Xe Hội / Thương Đội: lọc tăng tốc \u0027sm 30\u0027 \u0026 số lớn \u003e=10 khỏi đếm mảnh vàng (tránh đọc nhầm 300/tăng tốc 5m thành 5MV), siết shard_unnum (hết đếm ảo 13MV), nới regex Bảo Kê/Gia Nhập \u0026 bỏ chặn oan nút CTA khi Lam moi/Tai tro ở xa; (3) Xưởng Thú Cưng: chống khóa oan Chiết xuất x1 (-50%) khi màn hình bị toast thưởng \u0027Cho ăn\u0027 che (12:40:05) \u0026 mở lại pet_extract hôm nay (giữ khóa pet_feed); (4) Hộp quà 1/1 mép trái bản đồ (Vũ Điệu Giáng Sinh): mở rộng quét nx=65..815; (5) Làm gọn [lucky_bag_icon_dbg] tránh nhiễu chấm đỏ.",
+    "assetApiUrl":  "https://api.github.com/repos/truonggiangtvtk-cmd/topheroes-auto-releases/releases/assets/969694630"
 }
