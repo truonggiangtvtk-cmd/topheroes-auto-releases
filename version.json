@@ -1,10 +1,10 @@
 {
-    "versionCode":  61,
-    "versionName":  "2026-12-30_v6",
-    "apkFileName":  "TopHeroesAuto_2026-12-30_v6.apk",
-    "downloadUrl":  "https://github.com/truonggiangtvtk-cmd/topheroes-auto-releases/releases/download/v2026-12-30_v6/TopHeroesAuto_2026-12-30_v6.apk",
-    "sha256":  "317f2e6b3ea2a0d1a07436ea3da4a3dc014f3359d08ad7be5f439ac837b96884",
+    "versionCode":  62,
+    "versionName":  "2026-12-30_v7",
+    "apkFileName":  "TopHeroesAuto_2026-12-30_v7.apk",
+    "downloadUrl":  "https://github.com/truonggiangtvtk-cmd/topheroes-auto-releases/releases/download/v2026-12-30_v7/TopHeroesAuto_2026-12-30_v7.apk",
+    "sha256":  "e215f20108b88c1a14c798ccfb91676070e77723af1de8f27746a5a153b11cba",
     "sizeBytes":  49568878,
-    "changelog":  "v6 (2026-12-30) — Sửa dứt điểm 2 lỗi Công Nghệ Hội bắt sống từ log live v5 (13:04:20–13:05:27): (1) Chỉ dùng badge.redCount\u003e=14 khi chuyển tab đáy (gỡ coralRedRatio\u003e=0.04 vốn khớp nhầm nền nâu 3 tab không có 👍 làm lặp qua lại giữa 4 tab!); (2) Nâng ngưỡng bắt đầu quét cây công nghệ xuống dưới khung tiêu đề/lá cờ Hội đỏ (y\u003e=L.topY(295) thay vì 190 vốn bấm nhầm lá cờ kỳ lân đỏ tại (173,231)!) và siết fallback 👍 đậm phải kèm nền trắng creamRatio\u003e=0.12 \u0026 redCount\u003e=20.",
-    "assetApiUrl":  "https://api.github.com/repos/truonggiangtvtk-cmd/topheroes-auto-releases/releases/assets/969789769"
+    "changelog":  "v7 (2026-12-30) — Sửa tận gốc 2 lỗi bắt sống bằng ảnh live K50 Pro: (1) Đồng bộ lịch Đế Quốc Hắc Ám trong Event: dùng quét chậm tuần tự không vọt lố (snap trái rồi kéo 680-\u003e360, 550ms), thêm OCR crop thanh tab đáy \u0026 xử lý tab bị cắt mép trái (\u0027Ám Xâm\u0027); (2) Xưởng Thức Ăn (Chiết xuất x1 -50%): chuyển 3 cú kéo Đông Bắc ra vùng tuyết trống trung tâm (tránh nx=680 kẹt công trình/toast làm đứng yên 0px!) \u0026 căn chuẩn tọa độ theo ảnh probe_ws2/ws3/paw1 (nhà (609,400), [🛍🔄] +99*k/-96*k, Công Viên Thú Cưng +275*k/-85*k). Bổ sung swipeDurationMs vào StepDecision.",
+    "assetApiUrl":  "https://api.github.com/repos/truonggiangtvtk-cmd/topheroes-auto-releases/releases/assets/969845600"
 }
