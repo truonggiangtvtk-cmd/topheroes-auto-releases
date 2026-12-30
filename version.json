@@ -1,10 +1,10 @@
 {
-    "versionCode":  59,
-    "versionName":  "2026-12-30_v4",
-    "apkFileName":  "TopHeroesAuto_2026-12-30_v4.apk",
-    "downloadUrl":  "https://github.com/truonggiangtvtk-cmd/topheroes-auto-releases/releases/download/v2026-12-30_v4/TopHeroesAuto_2026-12-30_v4.apk",
-    "sha256":  "e9250ae7355c5c59be4f36f4e36250fff7f4927c81ff904cdcebe66e773f281f",
-    "sizeBytes":  49552494,
-    "changelog":  "v4 (2026-12-30) — Sửa quét lịch sự kiện Đế Quốc Hắc Ám (từ k50_et2/et3 \u0026 log 12:48:53): chặn đọc nhầm \u0027Kết thúc trong\u0027 / \u0027Chiến Báo\u0027 thành lịch đánh mới, tự xóa darkEmpireNextAtMs cũ, và mở rộng vuốt thanh tab đáy Event từ 4 -\u003e 6 bước (2 trái + 4 phải).",
-    "assetApiUrl":  "https://api.github.com/repos/truonggiangtvtk-cmd/topheroes-auto-releases/releases/assets/969732199"
+    "versionCode":  60,
+    "versionName":  "2026-12-30_v5",
+    "apkFileName":  "TopHeroesAuto_2026-12-30_v5.apk",
+    "downloadUrl":  "https://github.com/truonggiangtvtk-cmd/topheroes-auto-releases/releases/download/v2026-12-30_v5/TopHeroesAuto_2026-12-30_v5.apk",
+    "sha256":  "77f26b0da80d28b2c6900a3177e28aede4991d377b29a12fabde869d4bca8fd0",
+    "sizeBytes":  49568878,
+    "changelog":  "v5 (2026-12-30) — Sửa 2 lỗi từ phản hồi 12:53: (1) Trộm nhiều Rương vàng liên tiếp trong Chat Hội: mở lại Chat ngay sau mỗi lần trộm xong hoặc rương đã hết (lastChatScanAtMs=0L, tối đa 4 lần nối tiếp) và sửa chestKey thêm sender+dải y khi thiếu tọa độ (không đụng khóa 2 rương cùng loại như Rương Trù Phú); (2) Công Nghệ Hội: vuốt danh sách xuống tối đa 4 lần theo biến đếm riêng (reset khi vào màn/đổi tab) và bắt được cả mục có dấu 👍 đậm kể cả khi không thấy mũi tên xanh.",
+    "assetApiUrl":  "https://api.github.com/repos/truonggiangtvtk-cmd/topheroes-auto-releases/releases/assets/969757611"
 }
