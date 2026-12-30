@@ -1,10 +1,10 @@
 {
-    "versionCode":  56,
-    "versionName":  "2026-12-30_v1",
-    "apkFileName":  "TopHeroesAuto_2026-12-30_v1.apk",
-    "downloadUrl":  "https://github.com/truonggiangtvtk-cmd/topheroes-auto-releases/releases/download/v2026-12-30_v1/TopHeroesAuto_2026-12-30_v1.apk",
-    "sha256":  "d9f6059d34a84039aab59187423b429be05a52e2fe209d00ce18f00b243a8bc7",
+    "versionCode":  57,
+    "versionName":  "2026-12-30_v2",
+    "apkFileName":  "TopHeroesAuto_2026-12-30_v2.apk",
+    "downloadUrl":  "https://github.com/truonggiangtvtk-cmd/topheroes-auto-releases/releases/download/v2026-12-30_v2/TopHeroesAuto_2026-12-30_v2.apk",
+    "sha256":  "5708b1e2a3805736baaa79d68247a60ab64df02a00424f2e50aee09eed5a95e2",
     "sizeBytes":  49552494,
-    "changelog":  "v1 (2026-12-30) — Khắc phục 3 lỗi live trên K50 Pro: (1) Sửa tự chặn Túi Lộc kênh Thế Giới sau khi bấm icon góc trên phải (905,225) \u0026 thêm tên người gửi vào khóa chống trùng; (2) Hiệu chỉnh tọa độ nút [Túi/Đổi] Xưởng Thức Ăn (+122*k, -93*k), neo Vườn Thú Cưng (+218*k, -165*k), siết bộ lọc tránh nhầm Đá vân Ma Thuật \u0026 dò 4 điểm mở Xưởng (Cho ăn + Chiết xuất x1); (3) Sửa ngưỡng màu nút \u0027Miễn Phí\u0027 8 Xu Trang Trí (o\u003e=0.03) + không khóa vĩnh viễn khi chưa mở được Tiệm Đồ Trang Trí (deco_free_coin_v4_done). Giữ nguyên ưu tiên #1 đồng bộ 2 sự kiện tuần và chỉ giới hạn 20 lượt với Vua Bộ Xương (Rồng Đen không giới hạn).",
-    "assetApiUrl":  "https://api.github.com/repos/truonggiangtvtk-cmd/topheroes-auto-releases/releases/assets/968496207"
+    "changelog":  "v2 (2026-12-30) — Sửa 5 lỗi thực tế từ log K50 Pro sáng 30/12 (đã xác minh nhận xong 8 Xu Trang Trí miễn phí ở v1!): (1) Sửa lỗi ẩn menu Thành chính (L8220) tự bấm khoảng trống đóng Xưởng Thức Ăn sau 1.3s ngay khi vừa chạm trúng Xưởng (09:34 \u0026 10:06); (2) Túi Lộc / Túi Phúc Hội: tách bộ đếm icon góc trên phải riêng cho từng tab Hội / Thế Giới, lọc khẩu hiệu/tiêu đề khỏi khóa người gửi (\u0027de cung phat trien nhe\u0027), tránh đụng khóa tuiphuc khi thiếu tên người gửi, thêm \u0027tui phuc / cau may\u0027 vào popup \u0026 nới ngưỡng icon đỏ kèm [lucky_bag_icon_dbg]; (3) Thương Đội Hội: sửa lỗi bấm 1 lần nhưng cộng +2 lượt Xe Đỏ (09:24 1/5-\u003e3/5) khi chưa lên được/hết chỗ — chỉ cộng sau khi xác nhận lên xe hoặc đồng bộ từ bộ đếm thật; (4) Chống kẹt vòng lặp \u0027đang tải\u0027 sáng (10:18 lặp 96 lần): thêm phím Back mỗi 6 vòng từ lần 12 \u0026 thoát góc phải đáy; (5) Đóng bảng Thưởng Treo Máy nhanh bằng chạm khoảng trống trước thay vì bấm Back thừa.",
+    "assetApiUrl":  "https://api.github.com/repos/truonggiangtvtk-cmd/topheroes-auto-releases/releases/assets/969647382"
 }
