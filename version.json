@@ -1,10 +1,10 @@
 {
-    "versionCode":  55,
-    "versionName":  "2026-12-29_v9",
-    "apkFileName":  "TopHeroesAuto_2026-12-29_v9.apk",
-    "downloadUrl":  "https://github.com/truonggiangtvtk-cmd/topheroes-auto-releases/releases/download/v2026-12-29_v9/TopHeroesAuto_2026-12-29_v9.apk",
-    "sha256":  "4cf6c1e64f97e2a36572721b92230d21f1edcf11d2588a15919eb34eb9c07ead",
+    "versionCode":  56,
+    "versionName":  "2026-12-30_v1",
+    "apkFileName":  "TopHeroesAuto_2026-12-30_v1.apk",
+    "downloadUrl":  "https://github.com/truonggiangtvtk-cmd/topheroes-auto-releases/releases/download/v2026-12-30_v1/TopHeroesAuto_2026-12-30_v1.apk",
+    "sha256":  "d9f6059d34a84039aab59187423b429be05a52e2fe209d00ce18f00b243a8bc7",
     "sizeBytes":  49552494,
-    "changelog":  "v9 (2026-12-29) — Bản vá tổng hợp: (1) Sửa tâm bấm nút xanh \u0027+\u0027 trong Tiệm Điểm -\u003e Trang trí (dùng centroid toàn bộ cụm pixel xanh dương b\u003e=175 thay vì mép phải x=338 ở v8) \u0026 tự chạy lại lấy 8 Xu Trang Trí miễn phí (deco_free_coin_v3_done); (2) Bổ sung xử lý bảng \u0027Tinh Thể Địa Mạch\u0027 khi nhận Túi Phúc Hội: tự chọn tối đa (nếu có chữ MAX/Tối đa/Tất cả) và quyên góp hết (tối đa 6 lần bấm, tuyệt đối không chạm VND/Kim Cương) kèm log [leyline_crystal_dbg]; loại trừ khỏi guild_tech_donate.",
-    "assetApiUrl":  "https://api.github.com/repos/truonggiangtvtk-cmd/topheroes-auto-releases/releases/assets/963851872"
+    "changelog":  "v1 (2026-12-30) — Khắc phục 3 lỗi live trên K50 Pro: (1) Sửa tự chặn Túi Lộc kênh Thế Giới sau khi bấm icon góc trên phải (905,225) \u0026 thêm tên người gửi vào khóa chống trùng; (2) Hiệu chỉnh tọa độ nút [Túi/Đổi] Xưởng Thức Ăn (+122*k, -93*k), neo Vườn Thú Cưng (+218*k, -165*k), siết bộ lọc tránh nhầm Đá vân Ma Thuật \u0026 dò 4 điểm mở Xưởng (Cho ăn + Chiết xuất x1); (3) Sửa ngưỡng màu nút \u0027Miễn Phí\u0027 8 Xu Trang Trí (o\u003e=0.03) + không khóa vĩnh viễn khi chưa mở được Tiệm Đồ Trang Trí (deco_free_coin_v4_done). Giữ nguyên ưu tiên #1 đồng bộ 2 sự kiện tuần và chỉ giới hạn 20 lượt với Vua Bộ Xương (Rồng Đen không giới hạn).",
+    "assetApiUrl":  "https://api.github.com/repos/truonggiangtvtk-cmd/topheroes-auto-releases/releases/assets/968496207"
 }
