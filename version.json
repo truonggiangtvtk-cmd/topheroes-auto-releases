@@ -1,10 +1,10 @@
 {
-    "versionCode":  60,
-    "versionName":  "2026-12-30_v5",
-    "apkFileName":  "TopHeroesAuto_2026-12-30_v5.apk",
-    "downloadUrl":  "https://github.com/truonggiangtvtk-cmd/topheroes-auto-releases/releases/download/v2026-12-30_v5/TopHeroesAuto_2026-12-30_v5.apk",
-    "sha256":  "77f26b0da80d28b2c6900a3177e28aede4991d377b29a12fabde869d4bca8fd0",
+    "versionCode":  61,
+    "versionName":  "2026-12-30_v6",
+    "apkFileName":  "TopHeroesAuto_2026-12-30_v6.apk",
+    "downloadUrl":  "https://github.com/truonggiangtvtk-cmd/topheroes-auto-releases/releases/download/v2026-12-30_v6/TopHeroesAuto_2026-12-30_v6.apk",
+    "sha256":  "317f2e6b3ea2a0d1a07436ea3da4a3dc014f3359d08ad7be5f439ac837b96884",
     "sizeBytes":  49568878,
-    "changelog":  "v5 (2026-12-30) — Sửa 2 lỗi từ phản hồi 12:53: (1) Trộm nhiều Rương vàng liên tiếp trong Chat Hội: mở lại Chat ngay sau mỗi lần trộm xong hoặc rương đã hết (lastChatScanAtMs=0L, tối đa 4 lần nối tiếp) và sửa chestKey thêm sender+dải y khi thiếu tọa độ (không đụng khóa 2 rương cùng loại như Rương Trù Phú); (2) Công Nghệ Hội: vuốt danh sách xuống tối đa 4 lần theo biến đếm riêng (reset khi vào màn/đổi tab) và bắt được cả mục có dấu 👍 đậm kể cả khi không thấy mũi tên xanh.",
-    "assetApiUrl":  "https://api.github.com/repos/truonggiangtvtk-cmd/topheroes-auto-releases/releases/assets/969757611"
+    "changelog":  "v6 (2026-12-30) — Sửa dứt điểm 2 lỗi Công Nghệ Hội bắt sống từ log live v5 (13:04:20–13:05:27): (1) Chỉ dùng badge.redCount\u003e=14 khi chuyển tab đáy (gỡ coralRedRatio\u003e=0.04 vốn khớp nhầm nền nâu 3 tab không có 👍 làm lặp qua lại giữa 4 tab!); (2) Nâng ngưỡng bắt đầu quét cây công nghệ xuống dưới khung tiêu đề/lá cờ Hội đỏ (y\u003e=L.topY(295) thay vì 190 vốn bấm nhầm lá cờ kỳ lân đỏ tại (173,231)!) và siết fallback 👍 đậm phải kèm nền trắng creamRatio\u003e=0.12 \u0026 redCount\u003e=20.",
+    "assetApiUrl":  "https://api.github.com/repos/truonggiangtvtk-cmd/topheroes-auto-releases/releases/assets/969789769"
 }
