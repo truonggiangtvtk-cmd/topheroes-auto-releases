@@ -1,10 +1,10 @@
 {
-    "versionCode":  67,
-    "versionName":  "2026-12-31_v4",
-    "apkFileName":  "TopHeroesAuto_2026-12-31_v4.apk",
-    "downloadUrl":  "https://github.com/truonggiangtvtk-cmd/topheroes-auto-releases/releases/download/v2026-12-31_v4/TopHeroesAuto_2026-12-31_v4.apk",
-    "sha256":  "e92ade83cb99f4ee7e7439cdffb5e4f09b1c44b427d2716204a9da707770361e",
+    "versionCode":  68,
+    "versionName":  "2026-12-31_v5",
+    "apkFileName":  "TopHeroesAuto_2026-12-31_v5.apk",
+    "downloadUrl":  "https://github.com/truonggiangtvtk-cmd/topheroes-auto-releases/releases/download/v2026-12-31_v5/TopHeroesAuto_2026-12-31_v5.apk",
+    "sha256":  "584d3f239e7a88910490a04b867cf0dce524f73d2a8bf4bb2eea7095ddc4070e",
     "sizeBytes":  49585262,
-    "changelog":  "2026-12-31_v4: Sua loi luot Xe Do thu 5 (1000 KC) thoat ra ngoai du du dieu kien - nhan dien popup 1000 KC ke ca bieu tuong KC + Nhac nho, khong de co S5 cu ghi de 0/4, arm cua so 1000 KC cho Thuong Doi Hoi \u0026 Xe Do thuong dat chuan, sua nhan nham carriage_hub, chan pendingCarriageAttempt kep 5 ve 4 (gom cac ban va v1/v2/v3).",
-    "assetApiUrl":  "https://api.github.com/repos/truonggiangtvtk-cmd/topheroes-auto-releases/releases/assets/975787778"
+    "changelog":  "2026-12-31_v5: Sua loi bo sot Tui Loc khi 1 nguoi gui nhieu tui lien tiep hoac sau khi bam icon Tui Loc do nhay toi y=248 (reset alreadyTappedBag sau popup/shortcut, cho phep nhan nhieu tui cung nguoi gui theo jumpEpoch va xep chong \u003e=90 don vi, tang gioi han jump 10 / chatSteps 28, thu gon cardY1 tranh dinh Da nhan cua the tren).",
+    "assetApiUrl":  "https://api.github.com/repos/truonggiangtvtk-cmd/topheroes-auto-releases/releases/assets/976205712"
 }
