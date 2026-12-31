@@ -1,10 +1,10 @@
 {
-    "versionCode":  70,
-    "versionName":  "2026-12-31_v7",
-    "apkFileName":  "TopHeroesAuto_2026-12-31_v7.apk",
-    "downloadUrl":  "https://github.com/truonggiangtvtk-cmd/topheroes-auto-releases/releases/download/v2026-12-31_v7/TopHeroesAuto_2026-12-31_v7.apk",
-    "sha256":  "5dc375bca55e265ad3558744fe7c730ceacab0515f848815d6035d5244163cf3",
+    "versionCode":  71,
+    "versionName":  "2026-12-31_v8",
+    "apkFileName":  "TopHeroesAuto_2026-12-31_v8.apk",
+    "downloadUrl":  "https://github.com/truonggiangtvtk-cmd/topheroes-auto-releases/releases/download/v2026-12-31_v8/TopHeroesAuto_2026-12-31_v8.apk",
+    "sha256":  "3170ce4766a97ad8e5fdedc758b81f5ed3d62fac97e5a6fb6d35f338c48aface",
     "sizeBytes":  49585262,
-    "changelog":  "2026-12-31_v7: Sua loi lap vo han Tiec Giang Sinh \u003c-\u003e popup (loai tru cac trang su kien co mui ten \u003c- day / Tiec Giang Sinh khoi quests_screen, chong lap quests_screen\u003c-\u003epopup bang history 12 buoc trong decideQuests, va chan bam Xo/Tiec de len cot icon Event ben phai/HUD tren/khung Doi trai tren).",
-    "assetApiUrl":  "https://api.github.com/repos/truonggiangtvtk-cmd/topheroes-auto-releases/releases/assets/976706022"
+    "changelog":  "2026-12-31_v8: Ho tro thu thap day du ca 3 loai qua quanh Hoi (Xo Nuoc Da 5/5 + Tiec Le Ta On 5/5 + Hop Qua Giang Sinh 5/5), go skip_xmas tung chan nham Xo/Tiec va bo qua Hop Qua Giang Sinh, sua loi owner:h9pyuaulang (chi doi chieu coord khi co toa do tranh OCR lan tu o ben canh), bo sung [guild_tag_dbg] + tra detectedGuildTag tren moi nhanh decideGuild de tu hoc ma hoi GGs.",
+    "assetApiUrl":  "https://api.github.com/repos/truonggiangtvtk-cmd/topheroes-auto-releases/releases/assets/976751576"
 }
