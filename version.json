@@ -1,10 +1,10 @@
 {
-    "versionCode":  63,
-    "versionName":  "2026-12-30_v8",
-    "apkFileName":  "TopHeroesAuto_2026-12-30_v8.apk",
-    "downloadUrl":  "https://github.com/truonggiangtvtk-cmd/topheroes-auto-releases/releases/download/v2026-12-30_v8/TopHeroesAuto_2026-12-30_v8.apk",
-    "sha256":  "eabd5fe8439f2ef8b397a956b37de99e1dbc762a56117ea0907dc9cb5bc960a1",
-    "sizeBytes":  49568878,
-    "changelog":  "v8 (2026-12-30) — Sửa dứt điểm lỗi bấm nhầm tab \u0027Thử Thách Trên Đảo\u0027 khi đồng bộ \u0027Đế Quốc Hắc Ám\u0027: ML Kit gộp cả 4 tab đáy Event thành 1 OcrLine rộng nên ln.nx rơi vào giữa màn hình; nay nội suy tỷ lệ tọa độ X chính xác theo vị trí regex trong khung dòng OCR (cả Đế Quốc Hắc Ám lẫn Boss Hội đều bấm trúng tâm ngay lần đầu).",
-    "assetApiUrl":  "https://api.github.com/repos/truonggiangtvtk-cmd/topheroes-auto-releases/releases/assets/969875542"
+    "versionCode":  67,
+    "versionName":  "2026-12-31_v4",
+    "apkFileName":  "TopHeroesAuto_2026-12-31_v4.apk",
+    "downloadUrl":  "https://github.com/truonggiangtvtk-cmd/topheroes-auto-releases/releases/download/v2026-12-31_v4/TopHeroesAuto_2026-12-31_v4.apk",
+    "sha256":  "e92ade83cb99f4ee7e7439cdffb5e4f09b1c44b427d2716204a9da707770361e",
+    "sizeBytes":  49585262,
+    "changelog":  "2026-12-31_v4: Sua loi luot Xe Do thu 5 (1000 KC) thoat ra ngoai du du dieu kien - nhan dien popup 1000 KC ke ca bieu tuong KC + Nhac nho, khong de co S5 cu ghi de 0/4, arm cua so 1000 KC cho Thuong Doi Hoi \u0026 Xe Do thuong dat chuan, sua nhan nham carriage_hub, chan pendingCarriageAttempt kep 5 ve 4 (gom cac ban va v1/v2/v3).",
+    "assetApiUrl":  "https://api.github.com/repos/truonggiangtvtk-cmd/topheroes-auto-releases/releases/assets/975787778"
 }
