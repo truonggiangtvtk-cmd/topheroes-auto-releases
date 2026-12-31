@@ -1,10 +1,10 @@
 {
-    "versionCode":  68,
-    "versionName":  "2026-12-31_v5",
-    "apkFileName":  "TopHeroesAuto_2026-12-31_v5.apk",
-    "downloadUrl":  "https://github.com/truonggiangtvtk-cmd/topheroes-auto-releases/releases/download/v2026-12-31_v5/TopHeroesAuto_2026-12-31_v5.apk",
-    "sha256":  "584d3f239e7a88910490a04b867cf0dce524f73d2a8bf4bb2eea7095ddc4070e",
+    "versionCode":  69,
+    "versionName":  "2026-12-31_v6",
+    "apkFileName":  "TopHeroesAuto_2026-12-31_v6.apk",
+    "downloadUrl":  "https://github.com/truonggiangtvtk-cmd/topheroes-auto-releases/releases/download/v2026-12-31_v6/TopHeroesAuto_2026-12-31_v6.apk",
+    "sha256":  "a4cdce0c7e30c384d46d6b467901877bb677ee2f45a70fd0779808a9eec3bf06",
     "sizeBytes":  49585262,
-    "changelog":  "2026-12-31_v5: Sua loi bo sot Tui Loc khi 1 nguoi gui nhieu tui lien tiep hoac sau khi bam icon Tui Loc do nhay toi y=248 (reset alreadyTappedBag sau popup/shortcut, cho phep nhan nhieu tui cung nguoi gui theo jumpEpoch va xep chong \u003e=90 don vi, tang gioi han jump 10 / chatSteps 28, thu gon cardY1 tranh dinh Da nhan cua the tren).",
-    "assetApiUrl":  "https://api.github.com/repos/truonggiangtvtk-cmd/topheroes-auto-releases/releases/assets/976205712"
+    "changelog":  "2026-12-31_v6: Sua toan dien tinh nang Chi Vien su kien De Quoc Hac Am Xam Nhap - tu dong hoc ma hoi ownGuildTag tu Chat Hoi va trang Hoi, mo rong nhan dien ally_castle_detail va nut Chi Vien (xanh la/xanh duong + OCR trang 0/7..6/7), khong bo qua thanh trong khi OCR sot 0/7, mo rong vung quet \u0026 tam bam noc thanh dong minh gan nha (spiral pan), chong yoyo nut nha xanh (4.5km/45s), chan thu hoi nham doi dang Chi Vien, them Chi Vien/Ho Tro vao march_setup, va nhan dien su kien dang dien ra.",
+    "assetApiUrl":  "https://api.github.com/repos/truonggiangtvtk-cmd/topheroes-auto-releases/releases/assets/976231354"
 }
